@@ -13,6 +13,8 @@ const SITE_CONFIG = {
   whatsappDisplay: '+960 792 7596',
   secondaryPhone: '+960 781 7596',
   instagramUrl: 'https://www.instagram.com/ameeramaldives',
+  toursInstagramUrl: 'https://www.instagram.com/ameeratours',
+  facebookUrl: 'https://www.facebook.com/ameeramaldives/',
   tripadvisorUrl: 'https://www.tripadvisor.com/Hotel_Review-g6855151-d11435509-Reviews-Ameera_Maldives-Dhiffushi_Island.html',
   islandGuideUrl: 'https://ameerabrochure.my.canva.site/dhiffushi-island-guide',
   mapsDirectionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=Ameera%20Maldives%2C%20Dhilaasa%2C%20K%2C%20Dhiffushi%2008030%2C%20Maldives',
@@ -25,74 +27,50 @@ const SITE_CONFIG = {
     ro: {
       code: 'RO',
       label: 'Room Only',
-      note: 'Accommodation only — ideal if you want full flexibility to explore Dhiffushi’s local cafés and restaurants.'
+      note: 'Accommodation only — ideal for exploring Dhiffushi’s local cafés and restaurants.'
     },
     bb: {
       code: 'B&B',
       label: 'Bed & Breakfast',
-      note: 'Includes daily breakfast (07:00–09:00) at Ameera Restaurant.'
+      note: 'Includes daily breakfast at Ameera Restaurant (open daily 7:00 AM – 10:00 PM).'
     },
     hb: {
       code: 'HB',
       label: 'Half Board',
-      note: 'Includes daily breakfast (07:00–09:00) and dinner (19:00–21:00) at Ameera Restaurant.'
+      note: 'Includes daily breakfast and dinner at Ameera Restaurant (open daily 7:00 AM – 10:00 PM).'
     },
     fb: {
       code: 'FB',
       label: 'Full Board',
-      note: 'Includes daily breakfast (07:00–09:00), lunch (12:00–14:00) and dinner (19:00–21:00) at Ameera Restaurant.'
+      note: 'Includes daily breakfast, lunch and dinner at Ameera Restaurant (open daily 7:00 AM – 10:00 PM).'
     }
   },
 
-  // Room categories (10 Superior Double Rooms total — rates quoted directly on request)
+  // Unified room profile (10 Superior Double Rooms total — rates quoted directly on request)
   rooms: {
-    'superior-ground': {
-      name: 'Superior Double Room (Ground Floor)',
-      meta: '8 Rooms · Ground Floor · Up to 3 Guests (4 w/ 2 Bunk Beds on Request)',
+    'superior-double': {
+      name: 'Superior Double Room',
+      meta: '10 Rooms Total · Up to 3 Guests (4 w/ 2 Bunk Beds on Request) · Balcony on Request',
       image: 'assets/images/room-superior-wide.jpg',
       imageAlt: 'Handcrafted wooden Superior Double Room at Ameera Guest House with thatched ceiling and cozy daybed',
       gallery: [
         { src: 'assets/images/room-superior-wide.jpg', alt: 'Superior Double Room wide view with thatched ceiling and daybed' },
         { src: 'assets/images/room-superior-bed.jpg', alt: 'Handcrafted wooden bed and cozy tropical room lighting' },
+        { src: 'assets/images/room-balcony.jpg', alt: 'Private first-floor balcony available on request subject to availability' },
         { src: 'assets/images/room-amenities.jpg', alt: 'In-room teak wardrobe, TV, safe, minibar, and coffee station' },
         { src: 'assets/images/room-bathroom.jpg', alt: 'En-suite bathroom with handcrafted wood mirror and fresh towels' }
       ],
       description:
-        'Eight welcoming tropical-style Superior Double Rooms on the ground floor featuring handcrafted wooden furniture, thatched ceiling charm, and cozy décor. Standard layout accommodates up to 3 guests, and can be arranged with 2 bunk beds for up to 4 guests on request.',
+        'All 10 rooms at Ameera Guest House are handcrafted tropical-style Superior Double Rooms with thatched ceiling charm and cozy décor. Each room sleeps up to 3 guests standard, or up to 4 guests on request with 2 bunk beds. A limited number of first-floor rooms feature a private balcony and can be requested in your inquiry subject to availability.',
       amenities: [
-        'Ground-Floor Location (8 Rooms Total)',
+        '10 Handcrafted Superior Double Rooms',
         'Standard Occupancy: Up to 3 Guests (4 w/ 2 Bunk Beds on Request)',
         'Air Conditioning, Ceiling Fan & Universal Sockets',
+        'Private Balcony Available on Request (Subject to Availability)',
         'Unlimited Drinking Water Free of Charge',
         'Free Snorkeling Equipment During Your Stay',
         'Free Bath & Beach Towels, Hair Dryer, Soap & Shampoo',
-        'Flat-Screen TV, Mini Bar, Tea/Coffee & Safe',
-        'Free Wi-Fi · Extra Beds or Baby Cots on Request'
-      ]
-    },
-    'superior-balcony': {
-      name: 'Superior Double Room with Balcony',
-      meta: '2 Rooms · First Floor · Private Balcony · Up to 3 Guests (4 w/ 2 Bunk Beds)',
-      image: 'assets/images/room-balcony.jpg',
-      imageAlt: 'First-floor balcony at Ameera Guest House with live-edge wood table and woven timber ceiling',
-      gallery: [
-        { src: 'assets/images/room-balcony.jpg', alt: 'Private first-floor wooden balcony at Ameera Guest House' },
-        { src: 'assets/images/room-superior-wide.jpg', alt: 'Superior Double Room interior with thatched ceiling charm' },
-        { src: 'assets/images/room-superior-bed.jpg', alt: 'Handcrafted wooden bed and warm tropical accents' },
-        { src: 'assets/images/room-amenities.jpg', alt: 'In-room teak wardrobe, TV, safe, minibar, and coffee station' },
-        { src: 'assets/images/room-bathroom.jpg', alt: 'En-suite bathroom with handcrafted wood mirror and fresh towels' }
-      ],
-      description:
-        'Two exclusive first-floor Superior Double Rooms featuring a private handcrafted balcony with live-edge wooden seating overlooking island palms. Comfortably sleeps up to 3 guests standard, or up to 4 guests on request with 2 bunk beds.',
-      amenities: [
-        'First-Floor Location with Private Balcony (2 Rooms)',
-        'Standard Occupancy: Up to 3 Guests (4 w/ 2 Bunk Beds on Request)',
-        'Air Conditioning, Ceiling Fan & Universal Sockets',
-        'Unlimited Drinking Water Free of Charge',
-        'Free Snorkeling Equipment During Your Stay',
-        'Free Bath & Beach Towels, Hair Dryer, Soap & Shampoo',
-        'Flat-Screen TV, Mini Bar, Tea/Coffee & Safe',
-        'Free Wi-Fi · Extra Beds or Baby Cots on Request'
+        'Flat-Screen TV, Mini Bar, Tea/Coffee, Safe & Free Wi-Fi'
       ]
     }
   },
@@ -737,6 +715,26 @@ const SITE_CONFIG = {
       src: 'assets/images/excursion-sandbank.jpg',
       alt: 'Aerial view of travelers relaxing on a white-sand Maldives sandbank in turquoise lagoon',
       caption: 'Private sandbank escapes surrounded by crystal-clear shallow turquoise lagoons.'
+    },
+    {
+      src: 'assets/images/excursions/whale-shark.jpg',
+      alt: 'Aerial drone view of a whale shark gliding through turquoise Maldives waters',
+      caption: 'Full-day whale shark expedition captured by @ameeratours.'
+    },
+    {
+      src: 'assets/images/excursions/snorkelling-manta.jpg',
+      alt: 'Overhead drone shot of a manta ray in bright turquoise shallows at Dhiffushi',
+      caption: 'Manta ray gliding through Dhiffushi’s turquoise shallows (@ameeratours).'
+    },
+    {
+      src: 'assets/images/excursions/snorkelling-turtles.jpg',
+      alt: 'Snorkeller swimming above a sea turtle over a vibrant Maldives coral reef',
+      caption: 'Swimming alongside sea turtles over Turtle Reef (@ameeratours).'
+    },
+    {
+      src: 'assets/images/excursions/live-coral-garden.jpg',
+      alt: 'Freediver gliding down a thriving coral reef wall near Dhiffushi',
+      caption: 'Coral reef snorkelling tour highlights (@ameeratours).'
     }
   ]
 };
@@ -774,7 +772,7 @@ const SITE_CONFIG = {
   const quickCheckin = document.getElementById('quick-checkin');
   const quickCheckout = document.getElementById('quick-checkout');
   const quickGuests = document.getElementById('quick-guests');
-  const quickRoom = document.getElementById('quick-room');
+  const quickRooms = document.getElementById('quick-rooms');
 
   const mealPlanBtns = document.querySelectorAll('.meal-plan-btn');
   const mealPlanNote = document.getElementById('meal-plan-note');
@@ -782,7 +780,6 @@ const SITE_CONFIG = {
   const bookingForm = document.getElementById('booking-form');
   const bookCheckin = document.getElementById('book-checkin');
   const bookCheckout = document.getElementById('book-checkout');
-  const bookRoom = document.getElementById('book-room');
   const bookRooms = document.getElementById('book-rooms');
   const bookMealPlan = document.getElementById('book-meal-plan');
   const bookAdults = document.getElementById('book-adults');
@@ -899,7 +896,6 @@ const SITE_CONFIG = {
       const draft = {
         checkin: bookCheckin?.value || '',
         checkout: bookCheckout?.value || '',
-        room: bookRoom?.value || 'superior-ground',
         roomsCount: bookRooms?.value || '1',
         mealPlan: bookMealPlan?.value || state.activeMealPlan,
         adults: bookAdults?.value || '2',
@@ -934,11 +930,10 @@ const SITE_CONFIG = {
         bookCheckout.value = draft.checkout;
         if (quickCheckout) quickCheckout.value = draft.checkout;
       }
-      if (draft.room && SITE_CONFIG.rooms[draft.room]) {
-        if (bookRoom) bookRoom.value = draft.room;
-        if (quickRoom) quickRoom.value = draft.room;
+      if (draft.roomsCount && bookRooms) {
+        bookRooms.value = String(draft.roomsCount);
+        if (quickRooms) quickRooms.value = String(Math.min(Number(draft.roomsCount) || 1, 4));
       }
-      if (draft.roomsCount && bookRooms) bookRooms.value = String(draft.roomsCount);
       if (draft.mealPlan && SITE_CONFIG.mealPlans[draft.mealPlan]) {
         setMealPlan(draft.mealPlan, true);
       }
@@ -972,9 +967,8 @@ const SITE_CONFIG = {
 
     state.selectedExcursions.clear();
     initializeDefaults();
-    if (bookRoom) bookRoom.value = 'superior-ground';
-    if (quickRoom) quickRoom.value = 'superior-ground';
     if (bookRooms) bookRooms.value = '1';
+    if (quickRooms) quickRooms.value = '1';
     if (bookAdults) bookAdults.value = '2';
     if (quickGuests) quickGuests.value = '2';
     if (bookChildren) bookChildren.value = '0';
@@ -1180,11 +1174,11 @@ const SITE_CONFIG = {
   }
 
   function selectRoomAndScroll(roomId) {
-    if (bookRoom && SITE_CONFIG.rooms[roomId]) {
-      bookRoom.value = roomId;
+    const room = SITE_CONFIG.rooms[roomId] || SITE_CONFIG.rooms['superior-double'];
+    if (room) {
       updateStayEstimate();
       saveQuoteDraft();
-      showToast(`${SITE_CONFIG.rooms[roomId].name} selected for your inquiry.`);
+      showToast(`${room.name} ready for your quote request.`);
     }
     const bookSection = document.getElementById('book');
     if (bookSection) {
@@ -1318,8 +1312,7 @@ const SITE_CONFIG = {
 
   // Stay Request Summary Calculator
   function calculateEstimate() {
-    const roomId = bookRoom ? bookRoom.value : 'superior-ground';
-    const room = SITE_CONFIG.rooms[roomId] || SITE_CONFIG.rooms['superior-ground'];
+    const room = SITE_CONFIG.rooms['superior-double'];
     const roomsCount = Number(bookRooms ? bookRooms.value : 1) || 1;
     const planKey = bookMealPlan ? bookMealPlan.value : state.activeMealPlan;
     const plan = SITE_CONFIG.mealPlans[planKey] || SITE_CONFIG.mealPlans.bb;
@@ -1787,7 +1780,7 @@ const SITE_CONFIG = {
         }
         if (bookCheckin && quickCheckin) bookCheckin.value = quickCheckin.value;
         if (bookCheckout && quickCheckout) bookCheckout.value = quickCheckout.value;
-        if (bookRoom && quickRoom) bookRoom.value = quickRoom.value;
+        if (bookRooms && quickRooms) bookRooms.value = quickRooms.value;
 
         const guestCount = Number(quickGuests ? quickGuests.value : 2);
         if (bookAdults) {
@@ -1891,7 +1884,7 @@ const SITE_CONFIG = {
     }
 
     // Live Estimator Input Listeners & Draft Recording
-    [bookCheckin, bookCheckout, bookRoom, bookRooms, bookMealPlan, bookAdults, bookChildren, bookBunkRequest, bookTransfer].forEach(
+    [bookCheckin, bookCheckout, bookRooms, bookMealPlan, bookAdults, bookChildren, bookBunkRequest, bookTransfer].forEach(
       (el) => {
         if (el) {
           el.addEventListener('change', () => {

@@ -47,6 +47,7 @@
       },
       "sameAs": [
         "https://www.instagram.com/ameeramaldives",
+        "https://www.facebook.com/ameeramaldives/",
         "https://www.tripadvisor.com/Hotel_Review-g6855151-d11435509-Reviews-Ameera_Maldives-Dhiffushi_Island.html"
       ],
       "aggregateRating": {
@@ -199,10 +200,12 @@
             </select>
           </div>
           <div class="quick-field">
-            <label for="quick-room">Room Type</label>
-            <select id="quick-room" name="room">
-              <option value="superior-ground">Superior Double Room (Ground Floor)</option>
-              <option value="superior-balcony">Superior Double with Balcony (1st Floor)</option>
+            <label for="quick-rooms">Rooms</label>
+            <select id="quick-rooms" name="roomsCount">
+              <option value="1" selected>1 Room</option>
+              <option value="2">2 Rooms</option>
+              <option value="3">3 Rooms</option>
+              <option value="4">4+ Rooms</option>
             </select>
           </div>
           <button type="submit" class="btn btn--primary">Request Quote</button>
@@ -249,7 +252,7 @@
             <article class="fact-card">
               <div class="fact-card__value">10 Rooms</div>
               <div class="fact-card__label">Superior Double Rooms</div>
-              <div class="fact-card__note">8 ground floor · 2 first floor with balcony</div>
+              <div class="fact-card__note">Tropical comfort · up to 3–4 guests</div>
             </article>
             <article class="fact-card">
               <div class="fact-card__value">In-House</div>
@@ -276,7 +279,7 @@
             </span>
             <span class="amenity-pill">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-              2 First-Floor Balcony Rooms
+              Balcony on Request (Subject to Availability)
             </span>
             <span class="amenity-pill">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
@@ -349,88 +352,47 @@
               <button type="button" class="meal-plan-btn" data-meal-plan="hb" aria-pressed="false">Half Board</button>
               <button type="button" class="meal-plan-btn" data-meal-plan="fb" aria-pressed="false">Full Board</button>
             </div>
-            <span class="meal-switcher-note" id="meal-plan-note">Includes daily breakfast (07:00–09:00) at Ameera Restaurant.</span>
+            <span class="meal-switcher-note" id="meal-plan-note">Includes daily breakfast at Ameera Restaurant (open daily 7:00 AM – 10:00 PM).</span>
           </div>
         </div>
 
-        <div class="rooms-grid">
-          <!-- Ground Floor Superior Double (8 Rooms) -->
-          <article class="room-card reveal" data-room-id="superior-ground">
+        <div class="rooms-grid rooms-grid--single">
+          <!-- Unified Superior Double Room (10 Rooms Total) -->
+          <article class="room-card room-card--featured reveal" data-room-id="superior-double">
             <div class="room-card__media">
               <img
                 src="assets/images/room-superior-wide.jpg"
                 alt="Handcrafted wooden Superior Double Room at Ameera Guest House with thatched ceiling and cozy daybed"
                 loading="lazy"
               >
-              <span class="room-card__badge">8 Rooms · Ground Floor</span>
+              <span class="room-card__badge">10 Superior Double Rooms</span>
             </div>
             <div class="room-card__body">
               <div class="room-card__meta">
+                <span>10 Rooms Total</span>
+                <span>·</span>
                 <span>Up to 3 Guests</span>
                 <span>·</span>
                 <span>4 w/ 2 Bunk Beds</span>
-                <span>·</span>
-                <span>Ground Floor</span>
               </div>
-              <h3 class="room-card__title">Superior Double Room (Ground Floor)</h3>
+              <h3 class="room-card__title">Superior Double Room</h3>
               <p class="room-card__desc">
-                Handcrafted wooden details and tropical charm on the ground floor. Accommodates up to 3 guests standard, or 4 guests on request with 2 bunk beds.
+                All 10 rooms at Ameera Guest House are handcrafted tropical-style Superior Double Rooms with thatched ceiling charm and cozy island décor. Standard occupancy is up to 3 guests, or up to 4 guests on request with 2 bunk beds. A limited number of first-floor rooms feature a private balcony and can be requested subject to availability.
               </p>
               <ul class="room-card__specs">
-                <li>Ground Floor (8 Rooms)</li>
-                <li>Up to 3 Guests</li>
-                <li>4 Guests on Request (2 Bunk Beds)</li>
+                <li>Up to 3 Guests (4 w/ 2 Bunk Beds)</li>
+                <li>A/C, Wi-Fi &amp; Universal Sockets</li>
                 <li>Free Snorkeling Gear &amp; Water</li>
+                <li>Balcony on Request</li>
               </ul>
               <div class="room-card__footer">
                 <div class="room-price">
-                  <span class="room-price__amount" data-room-price="superior-ground">Request Quote</span>
+                  <span class="room-price__amount" data-room-price="superior-double">Request Quote</span>
                   <span class="room-price__unit" data-room-unit>Bed &amp; Breakfast</span>
                 </div>
                 <div class="room-card__actions">
-                  <button type="button" class="btn btn--outline btn--sm" data-open-room="superior-ground">View Details</button>
-                  <button type="button" class="btn btn--primary btn--sm" data-select-room="superior-ground">Select Room</button>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- First Floor Superior Double with Balcony (2 Rooms) -->
-          <article class="room-card reveal" data-room-id="superior-balcony">
-            <div class="room-card__media">
-              <img
-                src="assets/images/room-balcony.jpg"
-                alt="First-floor balcony at Ameera Guest House with live-edge wood table and woven timber ceiling"
-                loading="lazy"
-              >
-              <span class="room-card__badge">2 Rooms · First Floor</span>
-            </div>
-            <div class="room-card__body">
-              <div class="room-card__meta">
-                <span>Up to 3 Guests</span>
-                <span>·</span>
-                <span>4 w/ 2 Bunk Beds</span>
-                <span>·</span>
-                <span>Private Balcony</span>
-              </div>
-              <h3 class="room-card__title">Superior Double Room with Balcony</h3>
-              <p class="room-card__desc">
-                One of our two first-floor Superior Double Rooms featuring a handcrafted wooden balcony. Accommodates up to 3 guests standard, or 4 guests on request with 2 bunk beds.
-              </p>
-              <ul class="room-card__specs">
-                <li>First Floor (2 Rooms)</li>
-                <li>Private Balcony</li>
-                <li>Up to 3 Guests</li>
-                <li>4 Guests on Request (2 Bunk Beds)</li>
-              </ul>
-              <div class="room-card__footer">
-                <div class="room-price">
-                  <span class="room-price__amount" data-room-price="superior-balcony">Request Quote</span>
-                  <span class="room-price__unit" data-room-unit>Bed &amp; Breakfast</span>
-                </div>
-                <div class="room-card__actions">
-                  <button type="button" class="btn btn--outline btn--sm" data-open-room="superior-balcony">View Details</button>
-                  <button type="button" class="btn btn--primary btn--sm" data-select-room="superior-balcony">Select Room</button>
+                  <button type="button" class="btn btn--outline btn--sm" data-open-room="superior-double">View Photos &amp; Details</button>
+                  <button type="button" class="btn btn--primary btn--sm" data-select-room="superior-double">Request Quote</button>
                 </div>
               </div>
             </div>
@@ -493,10 +455,8 @@
               Our cozy on-site restaurant serves fresh dishes all day, combining authentic Maldivian flavors with international favorites—or reserve a candlelit private dinner right on the beach.
             </p>
 
-            <div class="dining-timings" aria-label="Meal Timings">
-              <span class="dining-timing-pill"><strong>Breakfast:</strong> 07:00 – 09:00</span>
-              <span class="dining-timing-pill"><strong>Lunch:</strong> 12:00 – 14:00</span>
-              <span class="dining-timing-pill"><strong>Dinner:</strong> 19:00 – 21:00</span>
+            <div class="dining-timings" aria-label="Restaurant Opening Hours">
+              <span class="dining-timing-pill"><strong>Open Daily:</strong> 7:00 AM – 10:00 PM</span>
             </div>
 
             <div class="dining-highlights">
@@ -789,6 +749,145 @@
             >
             <span class="gallery-item__overlay"><span class="gallery-item__caption">Private sandbank excursions</span></span>
           </button>
+
+          <button
+            type="button"
+            class="gallery-item"
+            data-gallery-index="12"
+            aria-label="View photo: Whale shark aerial drone view"
+          >
+            <img
+              src="assets/images/excursions/whale-shark.jpg"
+              alt="Aerial drone view of a whale shark gliding through turquoise Maldives waters"
+              loading="lazy"
+            >
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Whale shark expedition (@ameeratours)</span></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item"
+            data-gallery-index="13"
+            aria-label="View photo: Manta ray in Dhiffushi shallow waters"
+          >
+            <img
+              src="assets/images/excursions/snorkelling-manta.jpg"
+              alt="Overhead drone shot of a manta ray in bright turquoise shallows at Dhiffushi"
+              loading="lazy"
+            >
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Manta rays in Dhiffushi shallows</span></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item"
+            data-gallery-index="14"
+            aria-label="View photo: Snorkelling with sea turtles over coral reef"
+          >
+            <img
+              src="assets/images/excursions/snorkelling-turtles.jpg"
+              alt="Snorkeller swimming above a sea turtle over a vibrant Maldives coral reef"
+              loading="lazy"
+            >
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Turtle Reef snorkelling</span></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item"
+            data-gallery-index="15"
+            aria-label="View photo: Coral reef snorkelling tour"
+          >
+            <img
+              src="assets/images/excursions/live-coral-garden.jpg"
+              alt="Freediver gliding down a thriving coral reef wall near Dhiffushi"
+              loading="lazy"
+            >
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Coral reef snorkelling tour</span></span>
+          </button>
+        </div>
+
+        <div class="reels-strip reveal" aria-label="Excursion Video Reels from @ameeratours">
+          <div class="reels-strip__header">
+            <div>
+              <span class="eyebrow" style="margin-bottom: 0.25rem;">Excursion Videos · @ameeratours</span>
+              <h3>Watch our latest <em>ocean adventures.</em></h3>
+            </div>
+            <a
+              href="https://www.instagram.com/ameeratours"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--outline btn--sm"
+            >
+              Follow @ameeratours →
+            </a>
+          </div>
+
+          <div class="reels-grid">
+            <a
+              href="https://www.instagram.com/mimrah.imad/reel/DgueeaUBilR/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="reel-card"
+            >
+              <img src="assets/images/excursions/whale-shark.jpg" alt="Whale shark drone video reel cover" loading="lazy">
+              <span class="reel-card__play" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              </span>
+              <span class="reel-card__meta">
+                <strong>Whale Shark From Above</strong>
+                <span>Watch Reel on Instagram</span>
+              </span>
+            </a>
+
+            <a
+              href="https://www.instagram.com/mimrah.imad/reel/DdOp0Cwy_J5/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="reel-card"
+            >
+              <img src="assets/images/excursions/snorkelling-manta.jpg" alt="Manta rays in Dhiffushi video reel cover" loading="lazy">
+              <span class="reel-card__play" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              </span>
+              <span class="reel-card__meta">
+                <strong>Manta Rays in Dhiffushi</strong>
+                <span>Watch Reel on Instagram</span>
+              </span>
+            </a>
+
+            <a
+              href="https://www.instagram.com/ameeratours/reel/DghvXUYTxHq/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="reel-card"
+            >
+              <img src="assets/images/excursions/snorkelling-turtles.jpg" alt="Turtle Reef snorkelling video reel cover" loading="lazy">
+              <span class="reel-card__play" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              </span>
+              <span class="reel-card__meta">
+                <strong>Turtle Reef Snorkelling</strong>
+                <span>Watch Reel on Instagram</span>
+              </span>
+            </a>
+
+            <a
+              href="https://www.instagram.com/ameeratours/reel/DdTz3ssTG_P/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="reel-card"
+            >
+              <img src="assets/images/excursions/floating-lunch.jpg" alt="Sandbank lunch break drone video reel cover" loading="lazy">
+              <span class="reel-card__play" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              </span>
+              <span class="reel-card__meta">
+                <strong>Sandbank Lunch Break</strong>
+                <span>Watch Reel on Instagram</span>
+              </span>
+            </a>
+          </div>
         </div>
 
         <div class="ratings-strip reveal" aria-label="Verified Guest Ratings">
@@ -861,6 +960,17 @@
                 <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
               </svg>
               @ameeramaldives
+            </a>
+            <a
+              href="https://www.facebook.com/ameeramaldives/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--outline btn--sm"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+              Facebook
             </a>
           </div>
         </div>
@@ -943,6 +1053,17 @@
                   Instagram
                 </a>
                 <a
+                  href="https://www.facebook.com/ameeramaldives/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--outline btn--sm"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                  </svg>
+                  Facebook
+                </a>
+                <a
                   href="https://www.tripadvisor.com/Hotel_Review-g6855151-d11435509-Reviews-Ameera_Maldives-Dhiffushi_Island.html"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -997,7 +1118,7 @@
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
                 </button>
                 <div class="faq-panel" id="faq-4" role="region" aria-labelledby="faq-btn-4" hidden>
-                  We offer four flexible meal plans: Room Only, Bed &amp; Breakfast (07:00–09:00), Half Board (breakfast &amp; dinner), and Full Board (breakfast, lunch &amp; dinner). Room Only and Bed &amp; Breakfast are ideal if you plan to explore local island cafés, while Half Board and Full Board offer carefree dining at Ameera Restaurant (Lunch 12:00–14:00, Dinner 19:00–21:00).
+                  We offer four flexible meal plans: Room Only, Bed &amp; Breakfast, Half Board (breakfast &amp; dinner), and Full Board (breakfast, lunch &amp; dinner). Room Only and Bed &amp; Breakfast are ideal if you plan to explore local island cafés, while Half Board and Full Board offer carefree dining at Ameera Restaurant—open daily from 7:00 AM to 10:00 PM.
                 </div>
               </div>
 
@@ -1062,14 +1183,6 @@
                 </div>
 
                 <div class="form-field">
-                  <label for="book-room">Room Type</label>
-                  <select id="book-room" name="room">
-                    <option value="superior-ground">Superior Double — Ground Floor (8 rooms)</option>
-                    <option value="superior-balcony">Superior Double w/ Balcony — 1st Floor (2 rooms)</option>
-                  </select>
-                </div>
-
-                <div class="form-field">
                   <label for="book-rooms">Number of Rooms</label>
                   <select id="book-rooms" name="roomsCount">
                     <option value="1" selected>1 Room</option>
@@ -1081,7 +1194,7 @@
                   </select>
                 </div>
 
-                <div class="form-field form-field--full">
+                <div class="form-field">
                   <label for="book-meal-plan">Meal Plan</label>
                   <select id="book-meal-plan" name="mealPlan">
                     <option value="ro">Room Only</option>
@@ -1287,6 +1400,8 @@
           <h4>Connect</h4>
           <ul>
             <li><a href="https://www.instagram.com/ameeramaldives" target="_blank" rel="noopener noreferrer">Instagram (@ameeramaldives)</a></li>
+            <li><a href="https://www.instagram.com/ameeratours" target="_blank" rel="noopener noreferrer">Excursions (@ameeratours)</a></li>
+            <li><a href="https://www.facebook.com/ameeramaldives/" target="_blank" rel="noopener noreferrer">Facebook (Ameera Maldives)</a></li>
             <li><a href="https://www.tripadvisor.com/Hotel_Review-g6855151-d11435509-Reviews-Ameera_Maldives-Dhiffushi_Island.html" target="_blank" rel="noopener noreferrer">TripAdvisor Reviews</a></li>
             <li><a href="https://ameerabrochure.my.canva.site/dhiffushi-island-guide" target="_blank" rel="noopener noreferrer">Dhiffushi Island Guide</a></li>
             <li><a href="https://www.google.com/maps/dir/?api=1&destination=Ameera%20Maldives%2C%20Dhilaasa%2C%20K%2C%20Dhiffushi%2008030%2C%20Maldives" target="_blank" rel="noopener noreferrer">Google Maps Directions</a></li>
