@@ -718,23 +718,23 @@ const SITE_CONFIG = {
     },
     {
       src: 'assets/images/excursions/whale-shark.jpg',
-      alt: 'Aerial drone view of a whale shark gliding through turquoise Maldives waters',
-      caption: 'Full-day whale shark expedition captured by @ameeratours.'
+      alt: 'Whale shark gliding through clear blue Maldives waters with sun rays',
+      caption: 'Full-day whale shark expedition in South Ari Atoll.'
     },
     {
       src: 'assets/images/excursions/snorkelling-manta.jpg',
-      alt: 'Overhead drone shot of a manta ray in bright turquoise shallows at Dhiffushi',
-      caption: 'Manta ray gliding through Dhiffushi’s turquoise shallows (@ameeratours).'
+      alt: 'Overhead drone shot of a reef manta ray gliding through turquoise waters',
+      caption: 'Manta ray gliding across crystal-clear turquoise reef waters.'
     },
     {
       src: 'assets/images/excursions/snorkelling-turtles.jpg',
-      alt: 'Snorkeller swimming above a sea turtle over a vibrant Maldives coral reef',
-      caption: 'Swimming alongside sea turtles over Turtle Reef (@ameeratours).'
+      alt: 'Hawksbill sea turtle gliding closely over a Maldives coral reef',
+      caption: 'Swimming alongside hawksbill sea turtles over Turtle Reef.'
     },
     {
       src: 'assets/images/excursions/live-coral-garden.jpg',
-      alt: 'Freediver gliding down a thriving coral reef wall near Dhiffushi',
-      caption: 'Coral reef snorkelling tour highlights (@ameeratours).'
+      alt: 'Freediver gliding down a sunlit coral reef wall surrounded by orange reef fish',
+      caption: 'Coral reef snorkelling tour teeming with tropical reef fish.'
     }
   ]
 };
@@ -762,6 +762,7 @@ const SITE_CONFIG = {
 
   // DOM References
   const header = document.getElementById('site-header');
+  const heroBrand = document.querySelector('.hero__brand');
   const mobileDrawer = document.getElementById('mobile-drawer');
   const mobileOpenBtn = document.getElementById('mobile-menu-open');
   const mobileCloseBtn = document.getElementById('mobile-menu-close');
@@ -1045,10 +1046,12 @@ const SITE_CONFIG = {
     }
   }
 
-  // Sticky Header Scroll State
+  // Sticky Header Scroll State & Big Entrance Logo Transition
   function handleScroll() {
-    if (!header) return;
-    header.classList.toggle('is-scrolled', window.scrollY > 36);
+    const isScrolled = window.scrollY > 80;
+    if (header) header.classList.toggle('is-scrolled', isScrolled);
+    if (heroBrand) heroBrand.classList.toggle('is-minimized', isScrolled);
+    if (floatingWhatsapp) floatingWhatsapp.classList.toggle('is-visible', isScrolled);
   }
 
   // Mobile Drawer
