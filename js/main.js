@@ -56,6 +56,8 @@ const SITE_CONFIG = {
       gallery: [
         { src: 'assets/images/room-superior-wide.jpg', alt: 'Superior Double Room wide view with thatched ceiling and daybed' },
         { src: 'assets/images/room-superior-bed.jpg', alt: 'Handcrafted wooden bed and cozy tropical room lighting' },
+        { src: 'assets/images/instagram/ameera-room-bright.jpg', alt: 'Bright Superior Double Room with vaulted woven ceiling and daybed' },
+        { src: 'assets/images/instagram/ameera-courtyard-doors.jpg', alt: 'Shaded tropical garden courtyard and teak room doors' },
         { src: 'assets/images/room-balcony.jpg', alt: 'Private first-floor balcony available on request subject to availability' },
         { src: 'assets/images/room-amenities.jpg', alt: 'In-room teak wardrobe, TV, safe, minibar, and coffee station' },
         { src: 'assets/images/room-bathroom.jpg', alt: 'En-suite bathroom with handcrafted wood mirror and fresh towels' }
@@ -662,14 +664,104 @@ const SITE_CONFIG = {
       caption: 'Welcome to Ameera Guest House — handcrafted island charm in Dhiffushi.'
     },
     {
-      src: 'assets/images/courtyard-sand.jpg',
-      alt: 'Sandy courtyard inside Ameera Guest House with thatched palm roof and driftwood sculpture',
-      caption: 'Our barefoot sandy courtyard beneath a traditional woven palm canopy.'
+      src: 'assets/images/instagram/vivir-aerial-pavilion.jpg',
+      alt: 'Drone aerial view of a wooden boardwalk and shaded overwater pavilion stretching into a turquoise Maldives reef',
+      caption: 'Aerial view of overwater pavilion & turquoise reef.'
+    },
+    {
+      src: 'assets/images/instagram/ameera-welcome-juice.jpg',
+      alt: 'Smiling Ameera Guest House team member serving two fresh watermelon welcome juices',
+      caption: 'Warm island welcome with fresh watermelon juice.'
     },
     {
       src: 'assets/images/room-superior-wide.jpg',
       alt: 'Handcrafted wooden Superior Double Room at Ameera Guest House with thatched ceiling and daybed',
       caption: 'Superior Double Room — handcrafted wooden details, woven ceiling, and cozy daybed.'
+    },
+    {
+      src: 'assets/images/instagram/vivir-sandbar-boat.jpg',
+      alt: 'Drone aerial view of a curving white sandbank in turquoise water with an excursion speedboat moored alongside',
+      caption: 'Curving white sandbank & excursion speedboat.'
+    },
+    {
+      src: 'assets/images/instagram/ameera-grilled-lobster.jpg',
+      alt: 'Smiling Ameera Restaurant team member carrying two plates of fresh whole island lobster',
+      caption: 'Fresh island lobster served at Ameera Restaurant.'
+    },
+    {
+      src: 'assets/images/instagram/vivir-jetty-lagoon.jpg',
+      alt: 'Wooden jetty extending over crystal-clear turquoise lagoon waters beside a palm-lined white sand beach',
+      caption: 'Wooden jetty over glowing turquoise lagoon.'
+    },
+    {
+      src: 'assets/images/instagram/ameera-restaurant-guests.jpg',
+      alt: 'Guests enjoying open-air sandy-floor dining with woven armchairs at Ameera Restaurant',
+      caption: 'Open-air sandy-floor dining at Ameera Restaurant.'
+    },
+    {
+      src: 'assets/images/instagram/ameera-room-bright.jpg',
+      alt: 'Bright Superior Double Room at Ameera Guest House with vaulted woven ceiling, handcrafted wooden headboard, and daybed',
+      caption: 'Superior Double Room with vaulted woven ceiling.'
+    },
+    {
+      src: 'assets/images/dining-beach-dinner.jpg',
+      alt: 'Candlelit private beach dinner setup under fairy lights at Ameera Guest House',
+      caption: 'Private candlelit beach dinners arranged right along Dhiffushi’s shore.'
+    },
+    {
+      src: 'assets/images/ameera-speedboat.jpg',
+      alt: 'Ameera Dhiffushi Maldives speedboat cruising on crystal-clear turquoise water',
+      caption: 'Our Ameera speedboat for 40-minute on-demand transfers and reef excursions.'
+    },
+    {
+      src: 'assets/images/excursions/whale-shark.jpg',
+      alt: 'Whale shark gliding through clear blue Maldives waters with sun rays',
+      caption: 'Full-day whale shark expedition in South Ari Atoll.'
+    },
+    {
+      src: 'assets/images/excursions/snorkelling-manta.jpg',
+      alt: 'Overhead drone shot of a reef manta ray gliding through turquoise waters',
+      caption: 'Manta ray gliding across crystal-clear turquoise reef waters.'
+    },
+    {
+      src: 'assets/images/excursion-sandbank.jpg',
+      alt: 'Aerial view of travelers relaxing on a white-sand Maldives sandbank in turquoise lagoon',
+      caption: 'Private sandbank escapes surrounded by crystal-clear shallow turquoise lagoons.'
+    },
+    {
+      src: 'assets/images/instagram/vivir-lagoon-floats.jpg',
+      alt: 'Guests relaxing in colorful inflatable floats in crystal-clear shallow turquoise Maldives water',
+      caption: 'Relaxing in crystal-clear turquoise lagoon shallows.'
+    },
+    {
+      src: 'assets/images/excursions/snorkelling-turtles.jpg',
+      alt: 'Hawksbill sea turtle gliding closely over a Maldives coral reef',
+      caption: 'Swimming alongside hawksbill sea turtles over Turtle Reef.'
+    },
+    {
+      src: 'assets/images/excursions/live-coral-garden.jpg',
+      alt: 'Freediver gliding down a sunlit coral reef wall surrounded by orange reef fish',
+      caption: 'Coral reef snorkelling tour teeming with tropical reef fish.'
+    },
+    {
+      src: 'assets/images/courtyard-sand.jpg',
+      alt: 'Sandy courtyard inside Ameera Guest House with thatched palm roof and driftwood sculpture',
+      caption: 'Our barefoot sandy courtyard beneath a traditional woven palm canopy.'
+    },
+    {
+      src: 'assets/images/instagram/ameera-courtyard-doors.jpg',
+      alt: 'Shaded tropical garden courtyard with warm teak sliding glass doors for rooms 102 and 103 at Ameera Guest House',
+      caption: 'Shaded tropical garden courtyard & teak room doors.'
+    },
+    {
+      src: 'assets/images/instagram/ameera-honeymoon-room.jpg',
+      alt: 'Happy honeymoon couple in an Ameera Guest House room decorated with palm-leaf lettering and hibiscus flowers',
+      caption: 'Honeymoon room setup with palm-leaf art & hibiscus.'
+    },
+    {
+      src: 'assets/images/awards-wall.jpg',
+      alt: 'Framed Booking.com Guest Review Awards and TripAdvisor Certificates of Excellence at Ameera',
+      caption: 'Award-winning hospitality recognized by Booking.com (9.4 & 9.5) and TripAdvisor.'
     },
     {
       src: 'assets/images/room-balcony.jpg',
@@ -687,6 +779,11 @@ const SITE_CONFIG = {
       caption: 'En-suite bathroom with live-edge wooden mirror, fresh towels, and amenities.'
     },
     {
+      src: 'assets/images/instagram/ameera-restaurant-sign.jpg',
+      alt: 'Hand-drawn Ameera Restaurant chalkboard sign framed by lush tropical palms in golden afternoon light',
+      caption: 'Ameera Restaurant entrance sign in golden island light.'
+    },
+    {
       src: 'assets/images/restaurant-day.jpg',
       alt: 'Open-air sandy-floor dining hall at Restaurant by Ameera with ocean-marbled tables',
       caption: 'Restaurant by Ameera — relaxed sandy-floor dining serving Maldivian & international favorites.'
@@ -695,46 +792,6 @@ const SITE_CONFIG = {
       src: 'assets/images/lounge-seating.jpg',
       alt: 'Wooden garden lounge table with woven armchairs and warm terracotta cushions on sand',
       caption: 'Shaded island lounge seating — ideal for coffee, board games, and afternoon conversations.'
-    },
-    {
-      src: 'assets/images/dining-beach-dinner.jpg',
-      alt: 'Candlelit private beach dinner setup under fairy lights at Ameera Guest House',
-      caption: 'Private candlelit beach dinners arranged right along Dhiffushi’s shore.'
-    },
-    {
-      src: 'assets/images/ameera-speedboat.jpg',
-      alt: 'Ameera Dhiffushi Maldives speedboat cruising on crystal-clear turquoise water',
-      caption: 'Our Ameera speedboat for 40-minute on-demand transfers and reef excursions.'
-    },
-    {
-      src: 'assets/images/awards-wall.jpg',
-      alt: 'Framed Booking.com Guest Review Awards and TripAdvisor Certificates of Excellence at Ameera',
-      caption: 'Award-winning hospitality recognized by Booking.com (9.4 & 9.5) and TripAdvisor.'
-    },
-    {
-      src: 'assets/images/excursion-sandbank.jpg',
-      alt: 'Aerial view of travelers relaxing on a white-sand Maldives sandbank in turquoise lagoon',
-      caption: 'Private sandbank escapes surrounded by crystal-clear shallow turquoise lagoons.'
-    },
-    {
-      src: 'assets/images/excursions/whale-shark.jpg',
-      alt: 'Whale shark gliding through clear blue Maldives waters with sun rays',
-      caption: 'Full-day whale shark expedition in South Ari Atoll.'
-    },
-    {
-      src: 'assets/images/excursions/snorkelling-manta.jpg',
-      alt: 'Overhead drone shot of a reef manta ray gliding through turquoise waters',
-      caption: 'Manta ray gliding across crystal-clear turquoise reef waters.'
-    },
-    {
-      src: 'assets/images/excursions/snorkelling-turtles.jpg',
-      alt: 'Hawksbill sea turtle gliding closely over a Maldives coral reef',
-      caption: 'Swimming alongside hawksbill sea turtles over Turtle Reef.'
-    },
-    {
-      src: 'assets/images/excursions/live-coral-garden.jpg',
-      alt: 'Freediver gliding down a sunlit coral reef wall surrounded by orange reef fish',
-      caption: 'Coral reef snorkelling tour teeming with tropical reef fish.'
     }
   ]
 };
@@ -762,7 +819,12 @@ const SITE_CONFIG = {
 
   // DOM References
   const header = document.getElementById('site-header');
-  const heroBrand = document.querySelector('.hero__brand');
+  const heroBrand = document.getElementById('hero-brand');
+  const heroBrandLogo = document.getElementById('hero-brand-logo');
+  const headerBrandLogo = document.querySelector('#site-header .brand__logo');
+  const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let brandMetrics = null;
+  let scrollRafId = null;
   const mobileDrawer = document.getElementById('mobile-drawer');
   const mobileOpenBtn = document.getElementById('mobile-menu-open');
   const mobileCloseBtn = document.getElementById('mobile-menu-close');
@@ -833,6 +895,9 @@ const SITE_CONFIG = {
   const lightboxClose = document.getElementById('lightbox-close');
   const lightboxPrev = document.getElementById('lightbox-prev');
   const lightboxNext = document.getElementById('lightbox-next');
+
+  const galleryToggleBtn = document.getElementById('gallery-toggle-btn');
+  const extraGalleryItems = document.querySelectorAll('.gallery-item--extra');
 
   const datePopover = document.getElementById('date-popover');
   const dateTriggerBtns = document.querySelectorAll('[data-date-trigger]');
@@ -1046,12 +1111,83 @@ const SITE_CONFIG = {
     }
   }
 
-  // Sticky Header Scroll State & Big Entrance Logo Transition
-  function handleScroll() {
-    const isScrolled = window.scrollY > 80;
-    if (header) header.classList.toggle('is-scrolled', isScrolled);
-    if (heroBrand) heroBrand.classList.toggle('is-minimized', isScrolled);
+  // Sticky Header Scroll State & Banner Logo Glide Transition
+  function measureBrandMetrics() {
+    if (!heroBrandLogo || !headerBrandLogo) {
+      brandMetrics = null;
+      return;
+    }
+    const prevTransform = heroBrandLogo.style.transform;
+    heroBrandLogo.style.transform = '';
+    const originRect = heroBrandLogo.getBoundingClientRect();
+    const targetRect = headerBrandLogo.getBoundingClientRect();
+    heroBrandLogo.style.transform = prevTransform;
+
+    if (originRect.height > 0 && targetRect.height > 0) {
+      const y = window.scrollY || window.pageYOffset || 0;
+      brandMetrics = {
+        originLeft: originRect.left,
+        originTop: originRect.top + y,
+        originHeight: originRect.height,
+        targetLeft: targetRect.left,
+        targetTop: targetRect.top,
+        targetHeight: targetRect.height
+      };
+    }
+  }
+
+  function applyScrollVisuals() {
+    scrollRafId = null;
+    const y = Math.max(0, window.scrollY || window.pageYOffset || 0);
+
+    if (prefersReducedMotion) {
+      const isScrolled = y > 80;
+      if (header) {
+        header.classList.toggle('is-scrolled', isScrolled);
+        header.classList.toggle('is-brand-docked', isScrolled);
+      }
+      if (heroBrand) {
+        heroBrand.classList.toggle('is-docked', isScrolled);
+        heroBrand.style.setProperty('--banner-fade', isScrolled ? '1' : '0');
+      }
+      if (heroBrandLogo) heroBrandLogo.style.transform = '';
+      if (floatingWhatsapp) floatingWhatsapp.classList.toggle('is-visible', isScrolled);
+      return;
+    }
+
+    const SCROLL_DIST = 160;
+    const p = Math.min(1, y / SCROLL_DIST);
+    const isScrolled = y > 60;
+    const isDocked = p >= 0.92;
+
+    if (header) {
+      header.classList.toggle('is-scrolled', isScrolled);
+      header.classList.toggle('is-brand-docked', isDocked);
+    }
+    if (heroBrand) {
+      heroBrand.classList.toggle('is-docked', isDocked);
+      heroBrand.style.setProperty('--banner-fade', String(Math.min(1, p * 2.2)));
+    }
     if (floatingWhatsapp) floatingWhatsapp.classList.toggle('is-visible', isScrolled);
+
+    if (heroBrand && heroBrandLogo && brandMetrics) {
+      if (!isDocked && p > 0) {
+        const e = 1 - Math.pow(1 - p, 2);
+        const targetScale = brandMetrics.targetHeight / brandMetrics.originHeight;
+        const scale = 1 + (targetScale - 1) * e;
+        const tx = (brandMetrics.targetLeft - brandMetrics.originLeft) * e;
+        const ty = y + (brandMetrics.targetTop - brandMetrics.originTop) * e;
+        heroBrandLogo.style.transform = `translate3d(${tx.toFixed(2)}px, ${ty.toFixed(2)}px, 0) scale(${scale.toFixed(4)})`;
+      } else if (p === 0) {
+        heroBrandLogo.style.transform = '';
+        heroBrand.style.setProperty('--banner-fade', '0');
+      }
+    }
+  }
+
+  function handleScroll() {
+    if (scrollRafId !== null) return;
+    scrollRafId = window.requestAnimationFrame(applyScrollVisuals);
   }
 
   // Mobile Drawer
@@ -1765,7 +1901,20 @@ const SITE_CONFIG = {
   // Event Listeners
   function bindEvents() {
     window.addEventListener('scroll', handleScroll, { passive: true });
-    handleScroll();
+    if (heroBrandLogo) {
+      heroBrandLogo.addEventListener('load', () => {
+        measureBrandMetrics();
+        applyScrollVisuals();
+      });
+    }
+    if (headerBrandLogo) {
+      headerBrandLogo.addEventListener('load', () => {
+        measureBrandMetrics();
+        applyScrollVisuals();
+      });
+    }
+    measureBrandMetrics();
+    applyScrollVisuals();
 
     if (mobileOpenBtn) mobileOpenBtn.addEventListener('click', openMobileDrawer);
     if (mobileCloseBtn) mobileCloseBtn.addEventListener('click', closeMobileDrawer);
@@ -2075,6 +2224,20 @@ const SITE_CONFIG = {
       });
     }
 
+    if (galleryToggleBtn && extraGalleryItems.length) {
+      galleryToggleBtn.addEventListener('click', () => {
+        const isExpanded = galleryToggleBtn.getAttribute('aria-expanded') === 'true';
+        const nextExpanded = !isExpanded;
+        extraGalleryItems.forEach((item) => {
+          item.hidden = !nextExpanded;
+        });
+        galleryToggleBtn.setAttribute('aria-expanded', String(nextExpanded));
+        galleryToggleBtn.textContent = nextExpanded
+          ? 'Show Fewer Photos'
+          : `View All ${SITE_CONFIG.gallery.length} Photos (+${extraGalleryItems.length})`;
+      });
+    }
+
     // Global Keyboard Controls (Escape & Lightbox Arrows)
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
@@ -2130,6 +2293,8 @@ const SITE_CONFIG = {
     }, { passive: true });
 
     window.addEventListener('resize', () => {
+      measureBrandMetrics();
+      applyScrollVisuals();
       if (datePopover && !datePopover.hidden) positionDatePopover();
     });
 

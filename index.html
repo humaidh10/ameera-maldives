@@ -149,8 +149,11 @@
       <div class="hero__scrim" aria-hidden="true"></div>
 
       <div class="container hero__content">
-        <div class="hero__brand">
-          <img src="assets/images/logo-ameera.png" alt="Ameera Guest House" class="hero__brand-logo">
+        <div class="hero__brand" id="hero-brand">
+          <div class="hero__brand-bg" aria-hidden="true"></div>
+          <span class="hero__brand-rule" aria-hidden="true"></span>
+          <img src="assets/images/logo-ameera.png" alt="Ameera Guest House" class="hero__brand-logo" id="hero-brand-logo">
+          <span class="hero__brand-rule" aria-hidden="true"></span>
         </div>
         <p class="hero__kicker">Dhiffushi Island · Kaafu Atoll · 40 Min from Velana International Airport</p>
         <h1 class="hero__title">Your Home in the <em>Maldives.</em></h1>
@@ -603,20 +606,34 @@
             type="button"
             class="gallery-item"
             data-gallery-index="1"
-            aria-label="View photo: Sandy courtyard and palm canopy"
+            aria-label="View photo: Aerial overwater pavilion and turquoise reef"
           >
             <img
-              src="assets/images/courtyard-sand.jpg"
-              alt="Sandy courtyard inside Ameera Guest House with thatched palm roof and driftwood sculpture"
+              src="assets/images/instagram/vivir-aerial-pavilion.jpg"
+              alt="Drone aerial view of a wooden boardwalk and shaded overwater pavilion stretching into a turquoise Maldives reef"
               loading="lazy"
             >
-            <span class="gallery-item__overlay"><span class="gallery-item__caption">Barefoot sandy courtyard &amp; palm canopy</span></span>
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Aerial view of overwater pavilion &amp; turquoise reef</span></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item gallery-item--portrait"
+            data-gallery-index="2"
+            aria-label="View photo: Warm island welcome with fresh watermelon juice"
+          >
+            <img
+              src="assets/images/instagram/ameera-welcome-juice.jpg"
+              alt="Smiling Ameera Guest House team member serving two fresh watermelon welcome juices"
+              loading="lazy"
+            >
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Warm island welcome with fresh watermelon juice</span></span>
           </button>
 
           <button
             type="button"
             class="gallery-item"
-            data-gallery-index="2"
+            data-gallery-index="3"
             aria-label="View photo: Handcrafted wooden Superior Double Room"
           >
             <img
@@ -630,77 +647,77 @@
           <button
             type="button"
             class="gallery-item"
-            data-gallery-index="3"
-            aria-label="View photo: First-floor wooden balcony"
-          >
-            <img
-              src="assets/images/room-balcony.jpg"
-              alt="First-floor balcony at Ameera Guest House with live-edge wood table"
-              loading="lazy"
-            >
-            <span class="gallery-item__overlay"><span class="gallery-item__caption">Private first-floor balcony</span></span>
-          </button>
-
-          <button
-            type="button"
-            class="gallery-item"
             data-gallery-index="4"
-            aria-label="View photo: In-room teak wardrobe and amenities"
+            aria-label="View photo: Curving white sandbank and excursion speedboat"
           >
             <img
-              src="assets/images/room-amenities.jpg"
-              alt="In-room teak wardrobe, flat-screen TV, safe box, minibar, and coffee station"
+              src="assets/images/instagram/vivir-sandbar-boat.jpg"
+              alt="Drone aerial view of a curving white sandbank in turquoise water with an excursion speedboat moored alongside"
               loading="lazy"
             >
-            <span class="gallery-item__overlay"><span class="gallery-item__caption">In-room TV, safe, minibar &amp; kettle</span></span>
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Curving white sandbank &amp; excursion speedboat</span></span>
           </button>
 
           <button
             type="button"
-            class="gallery-item"
+            class="gallery-item gallery-item--portrait"
             data-gallery-index="5"
-            aria-label="View photo: Handcrafted wooden bathroom"
+            aria-label="View photo: Fresh island lobster served at Ameera Restaurant"
           >
             <img
-              src="assets/images/room-bathroom.jpg"
-              alt="Bathroom with handcrafted wooden mirror frame, vessel sink, and warm wooden sconces"
+              src="assets/images/instagram/ameera-grilled-lobster.jpg"
+              alt="Smiling Ameera Restaurant team member carrying two plates of fresh whole island lobster"
               loading="lazy"
             >
-            <span class="gallery-item__overlay"><span class="gallery-item__caption">Handcrafted wooden bathroom &amp; towels</span></span>
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Fresh island lobster served at Ameera Restaurant</span></span>
           </button>
 
           <button
             type="button"
             class="gallery-item"
             data-gallery-index="6"
-            aria-label="View photo: Open-air Restaurant by Ameera"
+            aria-label="View photo: Wooden jetty over glowing turquoise lagoon"
           >
             <img
-              src="assets/images/restaurant-day.jpg"
-              alt="Open-air sandy-floor dining hall at Restaurant by Ameera with ocean-marbled tables"
+              src="assets/images/instagram/vivir-jetty-lagoon.jpg"
+              alt="Wooden jetty extending over crystal-clear turquoise lagoon waters beside a palm-lined white sand beach"
               loading="lazy"
             >
-            <span class="gallery-item__overlay"><span class="gallery-item__caption">Restaurant by Ameera — sandy-floor dining</span></span>
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Wooden jetty over glowing turquoise lagoon</span></span>
           </button>
 
           <button
             type="button"
             class="gallery-item"
             data-gallery-index="7"
-            aria-label="View photo: Shaded garden lounge seating"
+            aria-label="View photo: Open-air sandy-floor dining at Ameera Restaurant"
           >
             <img
-              src="assets/images/lounge-seating.jpg"
-              alt="Wooden garden lounge table with woven armchairs and warm terracotta cushions on sand"
+              src="assets/images/instagram/ameera-restaurant-guests.jpg"
+              alt="Guests enjoying open-air sandy-floor dining with woven armchairs at Ameera Restaurant"
               loading="lazy"
             >
-            <span class="gallery-item__overlay"><span class="gallery-item__caption">Shaded island lounge seating</span></span>
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Open-air sandy-floor dining at Ameera Restaurant</span></span>
           </button>
 
           <button
             type="button"
             class="gallery-item"
             data-gallery-index="8"
+            aria-label="View photo: Superior Double Room with vaulted woven ceiling"
+          >
+            <img
+              src="assets/images/instagram/ameera-room-bright.jpg"
+              alt="Bright Superior Double Room at Ameera Guest House with vaulted woven ceiling, handcrafted wooden headboard, and daybed"
+              loading="lazy"
+            >
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Superior Double Room with vaulted woven ceiling</span></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item"
+            data-gallery-index="9"
             aria-label="View photo: Candlelit private beach dinner"
           >
             <img
@@ -713,8 +730,8 @@
 
           <button
             type="button"
-            class="gallery-item gallery-item--wide"
-            data-gallery-index="9"
+            class="gallery-item"
+            data-gallery-index="10"
             aria-label="View photo: Ameera Dhiffushi Maldives speedboat"
           >
             <img
@@ -728,35 +745,7 @@
           <button
             type="button"
             class="gallery-item"
-            data-gallery-index="10"
-            aria-label="View photo: Guest Review Awards wall"
-          >
-            <img
-              src="assets/images/awards-wall.jpg"
-              alt="Framed Booking.com Guest Review Awards and TripAdvisor Certificates of Excellence at Ameera"
-              loading="lazy"
-            >
-            <span class="gallery-item__overlay"><span class="gallery-item__caption">Booking.com &amp; TripAdvisor Awards</span></span>
-          </button>
-
-          <button
-            type="button"
-            class="gallery-item"
             data-gallery-index="11"
-            aria-label="View photo: Aerial sandbank in turquoise lagoon"
-          >
-            <img
-              src="assets/images/excursion-sandbank.jpg"
-              alt="Aerial view of travelers relaxing on a white-sand Maldives sandbank in turquoise lagoon"
-              loading="lazy"
-            >
-            <span class="gallery-item__overlay"><span class="gallery-item__caption">Private sandbank excursions</span></span>
-          </button>
-
-          <button
-            type="button"
-            class="gallery-item"
-            data-gallery-index="12"
             aria-label="View photo: Whale shark swimming in blue ocean"
           >
             <img
@@ -770,7 +759,7 @@
           <button
             type="button"
             class="gallery-item"
-            data-gallery-index="13"
+            data-gallery-index="12"
             aria-label="View photo: Manta ray gliding over turquoise reef"
           >
             <img
@@ -781,11 +770,43 @@
             <span class="gallery-item__overlay"><span class="gallery-item__caption">Manta ray snorkelling</span></span>
           </button>
 
+          <!-- Expandable Extra Photos (indices 13..26) -->
           <button
             type="button"
-            class="gallery-item"
+            class="gallery-item gallery-item--wide gallery-item--extra"
+            data-gallery-index="13"
+            aria-label="View photo: Aerial sandbank in turquoise lagoon"
+            hidden
+          >
+            <img
+              src="assets/images/excursion-sandbank.jpg"
+              alt="Aerial view of travelers relaxing on a white-sand Maldives sandbank in turquoise lagoon"
+              loading="lazy"
+            >
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Private sandbank excursions</span></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item gallery-item--extra"
             data-gallery-index="14"
+            aria-label="View photo: Relaxing in crystal-clear turquoise lagoon shallows"
+            hidden
+          >
+            <img
+              src="assets/images/instagram/vivir-lagoon-floats.jpg"
+              alt="Guests relaxing in colorful inflatable floats in crystal-clear shallow turquoise Maldives water"
+              loading="lazy"
+            >
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Relaxing in crystal-clear turquoise lagoon shallows</span></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item gallery-item--extra"
+            data-gallery-index="15"
             aria-label="View photo: Sea turtle swimming over coral reef"
+            hidden
           >
             <img
               src="assets/images/excursions/snorkelling-turtles.jpg"
@@ -797,9 +818,10 @@
 
           <button
             type="button"
-            class="gallery-item"
-            data-gallery-index="15"
+            class="gallery-item gallery-item--extra"
+            data-gallery-index="16"
             aria-label="View photo: Freediver along colorful coral reef wall"
+            hidden
           >
             <img
               src="assets/images/excursions/live-coral-garden.jpg"
@@ -808,85 +830,360 @@
             >
             <span class="gallery-item__overlay"><span class="gallery-item__caption">Coral reef snorkelling tour</span></span>
           </button>
+
+          <button
+            type="button"
+            class="gallery-item gallery-item--extra"
+            data-gallery-index="17"
+            aria-label="View photo: Sandy courtyard and palm canopy"
+            hidden
+          >
+            <img
+              src="assets/images/courtyard-sand.jpg"
+              alt="Sandy courtyard inside Ameera Guest House with thatched palm roof and driftwood sculpture"
+              loading="lazy"
+            >
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Barefoot sandy courtyard &amp; palm canopy</span></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item gallery-item--extra"
+            data-gallery-index="18"
+            aria-label="View photo: Shaded tropical garden courtyard and teak room doors"
+            hidden
+          >
+            <img
+              src="assets/images/instagram/ameera-courtyard-doors.jpg"
+              alt="Shaded tropical garden courtyard with warm teak sliding glass doors for rooms 102 and 103 at Ameera Guest House"
+              loading="lazy"
+            >
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Shaded tropical garden courtyard &amp; teak room doors</span></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item gallery-item--extra gallery-item--portrait"
+            data-gallery-index="19"
+            aria-label="View photo: Honeymoon room setup with palm-leaf art and hibiscus"
+            hidden
+          >
+            <img
+              src="assets/images/instagram/ameera-honeymoon-room.jpg"
+              alt="Happy honeymoon couple in an Ameera Guest House room decorated with palm-leaf lettering and hibiscus flowers"
+              loading="lazy"
+            >
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Honeymoon room setup with palm-leaf art &amp; hibiscus</span></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item gallery-item--wide gallery-item--extra"
+            data-gallery-index="20"
+            aria-label="View photo: Guest Review Awards wall"
+            hidden
+          >
+            <img
+              src="assets/images/awards-wall.jpg"
+              alt="Framed Booking.com Guest Review Awards and TripAdvisor Certificates of Excellence at Ameera"
+              loading="lazy"
+            >
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Booking.com &amp; TripAdvisor Awards</span></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item gallery-item--extra"
+            data-gallery-index="21"
+            aria-label="View photo: First-floor wooden balcony"
+            hidden
+          >
+            <img
+              src="assets/images/room-balcony.jpg"
+              alt="First-floor balcony at Ameera Guest House with live-edge wood table"
+              loading="lazy"
+            >
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Private first-floor balcony</span></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item gallery-item--extra"
+            data-gallery-index="22"
+            aria-label="View photo: In-room teak wardrobe and amenities"
+            hidden
+          >
+            <img
+              src="assets/images/room-amenities.jpg"
+              alt="In-room teak wardrobe, flat-screen TV, safe box, minibar, and coffee station"
+              loading="lazy"
+            >
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">In-room TV, safe, minibar &amp; kettle</span></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item gallery-item--extra"
+            data-gallery-index="23"
+            aria-label="View photo: Handcrafted wooden bathroom"
+            hidden
+          >
+            <img
+              src="assets/images/room-bathroom.jpg"
+              alt="Bathroom with handcrafted wooden mirror frame, vessel sink, and warm wooden sconces"
+              loading="lazy"
+            >
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Handcrafted wooden bathroom &amp; towels</span></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item gallery-item--extra"
+            data-gallery-index="24"
+            aria-label="View photo: Ameera Restaurant entrance sign in golden island light"
+            hidden
+          >
+            <img
+              src="assets/images/instagram/ameera-restaurant-sign.jpg"
+              alt="Hand-drawn Ameera Restaurant chalkboard sign framed by lush tropical palms in golden afternoon light"
+              loading="lazy"
+            >
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Ameera Restaurant entrance sign in golden island light</span></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item gallery-item--extra"
+            data-gallery-index="25"
+            aria-label="View photo: Open-air Restaurant by Ameera"
+            hidden
+          >
+            <img
+              src="assets/images/restaurant-day.jpg"
+              alt="Open-air sandy-floor dining hall at Restaurant by Ameera with ocean-marbled tables"
+              loading="lazy"
+            >
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Restaurant by Ameera — sandy-floor dining</span></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item gallery-item--extra"
+            data-gallery-index="26"
+            aria-label="View photo: Shaded garden lounge seating"
+            hidden
+          >
+            <img
+              src="assets/images/lounge-seating.jpg"
+              alt="Wooden garden lounge table with woven armchairs and warm terracotta cushions on sand"
+              loading="lazy"
+            >
+            <span class="gallery-item__overlay"><span class="gallery-item__caption">Shaded island lounge seating</span></span>
+          </button>
         </div>
 
-        <div class="reels-strip reveal" aria-label="Excursion Video Reels from @ameeratours">
+        <div class="gallery-more-wrap reveal">
+          <button
+            type="button"
+            class="btn btn--outline"
+            id="gallery-toggle-btn"
+            aria-expanded="false"
+          >
+            View All 27 Photos (+14)
+          </button>
+        </div>
+
+        <div class="reels-strip reveal" aria-label="Recent Island &amp; Ocean Video Reels from @ameeramaldives and @vivir.maldivas">
           <div class="reels-strip__header">
             <div>
-              <span class="eyebrow" style="margin-bottom: 0.25rem;">Excursion Videos · @ameeratours</span>
-              <h3>Watch our latest <em>ocean adventures.</em></h3>
+              <span class="eyebrow" style="margin-bottom: 0.25rem;">Recent Island &amp; Ocean Reels · @ameeramaldives · @vivir.maldivas</span>
+              <h3>Watch our latest <em>island &amp; ocean videos.</em></h3>
             </div>
-            <a
-              href="https://www.instagram.com/ameeratours"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn--outline btn--sm"
-            >
-              Follow @ameeratours →
-            </a>
+            <div class="reels-strip__actions">
+              <a
+                href="https://www.instagram.com/ameeramaldives/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--outline btn--sm"
+              >
+                @ameeramaldives →
+              </a>
+              <a
+                href="https://www.instagram.com/vivir.maldivas/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--outline btn--sm"
+              >
+                @vivir.maldivas →
+              </a>
+              <a
+                href="https://www.instagram.com/ameeratours"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--outline btn--sm"
+              >
+                @ameeratours →
+              </a>
+            </div>
           </div>
 
           <div class="reels-grid">
             <a
-              href="https://www.instagram.com/mimrah.imad/reel/DgueeaUBilR/"
+              href="https://www.instagram.com/ameeramaldives/reel/DghABjWBTs5/"
               target="_blank"
               rel="noopener noreferrer"
               class="reel-card"
+              data-reel-code="DghABjWBTs5"
+              data-reel-title="Dhiffushi Beach &amp; Lagoon Aerial"
+              data-reel-account="@ameeramaldives"
             >
-              <img src="assets/images/excursions/whale-shark.jpg" alt="Whale shark drone video reel cover" loading="lazy">
+              <img src="assets/images/instagram/vivir-aerial-pavilion.jpg" alt="Dhiffushi beach and turquoise lagoon aerial video reel cover" loading="lazy">
+              <span class="reel-card__badge">@ameeramaldives</span>
               <span class="reel-card__play" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
               </span>
               <span class="reel-card__meta">
-                <strong>Whale Shark From Above</strong>
+                <strong>Dhiffushi Beach &amp; Lagoon Aerial</strong>
                 <span>Watch Reel on Instagram</span>
               </span>
             </a>
 
             <a
-              href="https://www.instagram.com/mimrah.imad/reel/DdOp0Cwy_J5/"
+              href="https://www.instagram.com/ameeramaldives/reel/DgUixTRh3yf/"
               target="_blank"
               rel="noopener noreferrer"
               class="reel-card"
+              data-reel-code="DgUixTRh3yf"
+              data-reel-title="Eagle Ray Reef Freediving"
+              data-reel-account="@ameeramaldives"
             >
-              <img src="assets/images/excursions/snorkelling-manta.jpg" alt="Manta rays in Dhiffushi video reel cover" loading="lazy">
+              <img src="assets/images/excursions/snorkelling-manta.jpg" alt="Eagle ray reef freediving video reel cover" loading="lazy">
+              <span class="reel-card__badge">@ameeramaldives</span>
               <span class="reel-card__play" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
               </span>
               <span class="reel-card__meta">
-                <strong>Manta Rays in Dhiffushi</strong>
+                <strong>Eagle Ray Reef Freediving</strong>
                 <span>Watch Reel on Instagram</span>
               </span>
             </a>
 
             <a
-              href="https://www.instagram.com/ameeratours/reel/DghvXUYTxHq/"
+              href="https://www.instagram.com/ameeramaldives/reel/Df7L5GlPz9A/"
               target="_blank"
               rel="noopener noreferrer"
               class="reel-card"
+              data-reel-code="Df7L5GlPz9A"
+              data-reel-title="Whale Shark Snorkeling"
+              data-reel-account="@ameeramaldives"
             >
-              <img src="assets/images/excursions/snorkelling-turtles.jpg" alt="Turtle Reef snorkelling video reel cover" loading="lazy">
+              <img src="assets/images/excursions/whale-shark.jpg" alt="Whale shark snorkeling video reel cover" loading="lazy">
+              <span class="reel-card__badge">@ameeramaldives</span>
               <span class="reel-card__play" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
               </span>
               <span class="reel-card__meta">
-                <strong>Turtle Reef Snorkelling</strong>
+                <strong>Whale Shark Snorkeling</strong>
                 <span>Watch Reel on Instagram</span>
               </span>
             </a>
 
             <a
-              href="https://www.instagram.com/ameeratours/reel/DdTz3ssTG_P/"
+              href="https://www.instagram.com/vivir.maldivas/reel/Dgp_MTcBfMr/"
               target="_blank"
               rel="noopener noreferrer"
               class="reel-card"
+              data-reel-code="Dgp_MTcBfMr"
+              data-reel-title="Maldives Underwater World"
+              data-reel-account="@vivir.maldivas"
             >
-              <img src="assets/images/excursions/floating-lunch.jpg" alt="Sandbank lunch break drone video reel cover" loading="lazy">
+              <img src="assets/images/excursions/live-coral-garden.jpg" alt="Maldives underwater world freediving video reel cover" loading="lazy">
+              <span class="reel-card__badge">@vivir.maldivas</span>
               <span class="reel-card__play" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
               </span>
               <span class="reel-card__meta">
-                <strong>Sandbank Lunch Break</strong>
+                <strong>Maldives Underwater World</strong>
+                <span>Watch Reel on Instagram</span>
+              </span>
+            </a>
+
+            <a
+              href="https://www.instagram.com/vivir.maldivas/reel/DgZ2TxquNVF/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="reel-card"
+              data-reel-code="DgZ2TxquNVF"
+              data-reel-title="Coral Reef &amp; Marine Life"
+              data-reel-account="@vivir.maldivas"
+            >
+              <img src="assets/images/excursions/two-point-snorkelling.jpg" alt="Coral reef and marine life video reel cover" loading="lazy">
+              <span class="reel-card__badge">@vivir.maldivas</span>
+              <span class="reel-card__play" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              </span>
+              <span class="reel-card__meta">
+                <strong>Coral Reef &amp; Marine Life</strong>
+                <span>Watch Reel on Instagram</span>
+              </span>
+            </a>
+
+            <a
+              href="https://www.instagram.com/ameeramaldives/reel/DcbeBr5MJNR/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="reel-card"
+              data-reel-code="DcbeBr5MJNR"
+              data-reel-title="Swimming with Sea Turtles"
+              data-reel-account="@ameeramaldives"
+            >
+              <img src="assets/images/excursions/snorkelling-turtles.jpg" alt="Swimming with sea turtles video reel cover" loading="lazy">
+              <span class="reel-card__badge">@ameeramaldives</span>
+              <span class="reel-card__play" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              </span>
+              <span class="reel-card__meta">
+                <strong>Swimming with Sea Turtles</strong>
+                <span>Watch Reel on Instagram</span>
+              </span>
+            </a>
+
+            <a
+              href="https://www.instagram.com/ameeramaldives/reel/Db79IM3TAuF/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="reel-card"
+              data-reel-code="Db79IM3TAuF"
+              data-reel-title="Sandbank &amp; Turquoise Lagoon"
+              data-reel-account="@ameeramaldives"
+            >
+              <img src="assets/images/instagram/vivir-sandbar-boat.jpg" alt="Sandbank and turquoise lagoon video reel cover" loading="lazy">
+              <span class="reel-card__badge">@ameeramaldives</span>
+              <span class="reel-card__play" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              </span>
+              <span class="reel-card__meta">
+                <strong>Sandbank &amp; Turquoise Lagoon</strong>
+                <span>Watch Reel on Instagram</span>
+              </span>
+            </a>
+
+            <a
+              href="https://www.instagram.com/ameeramaldives/reel/DbvCpyGzQnD/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="reel-card"
+              data-reel-code="DbvCpyGzQnD"
+              data-reel-title="360° of Blue — Dhiffushi Lagoon"
+              data-reel-account="@ameeramaldives"
+            >
+              <img src="assets/images/instagram/vivir-jetty-lagoon.jpg" alt="360 degrees of blue Dhiffushi lagoon video reel cover" loading="lazy">
+              <span class="reel-card__badge">@ameeramaldives</span>
+              <span class="reel-card__play" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              </span>
+              <span class="reel-card__meta">
+                <strong>360° of Blue — Dhiffushi Lagoon</strong>
                 <span>Watch Reel on Instagram</span>
               </span>
             </a>
