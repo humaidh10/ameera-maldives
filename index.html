@@ -491,9 +491,19 @@
     </section>
 
     <!-- Getting Here: Transfer Guide -->
-    <section class="section section--linen" id="transfers">
+    <section class="section section--transfers" id="transfers">
+      <div class="transfers-backdrop" aria-hidden="true">
+        <div class="transfers-backdrop__ocean">
+          <img src="assets/images/transfers-drone-ocean.jpg" alt="" loading="lazy">
+        </div>
+        <div class="transfers-backdrop__boat-track">
+          <img src="assets/images/transfers-drone-launch.jpg" alt="" class="transfers-backdrop__boat" loading="lazy">
+        </div>
+        <div class="transfers-backdrop__scrim"></div>
+      </div>
+
       <div class="container">
-        <div class="section-header reveal">
+        <div class="section-header transfer-stage-item" style="--stage-delay: 1.85s;">
           <div class="section-header__copy">
             <span class="eyebrow">Velana Airport (MLE) to Dhiffushi</span>
             <h2 class="section-title">Effortless speedboat arrival <em>in 40 minutes.</em></h2>
@@ -501,10 +511,13 @@
               No domestic flights needed. Dhiffushi sits just 40 minutes across the turquoise waters of North Malé Atoll from Velana International Airport—and we arrange our speedboats timely on demand around your arrival and departure.
             </p>
           </div>
+          <button type="button" class="btn btn--ghost-light btn--sm transfers-replay-btn" id="replay-boat-btn">
+            ↻ Replay Boat Arrival
+          </button>
         </div>
 
         <div class="transfers-grid">
-          <article class="transfer-card transfer-card--featured reveal">
+          <article class="transfer-card transfer-card--featured transfer-stage-item" style="--stage-delay: 2.05s;">
             <span class="transfer-card__badge">Arranged On Demand</span>
             <h3>Speedboat Transfer (Per Person)</h3>
             <div class="transfer-card__price">$35 USD <span>per person · one-way (approx. 40 min)</span></div>
@@ -515,7 +528,7 @@
             </ul>
           </article>
 
-          <article class="transfer-card reveal">
+          <article class="transfer-card transfer-stage-item" style="--stage-delay: 2.18s;">
             <span class="transfer-card__badge">Private Hire</span>
             <h3>Private Speedboat Hire</h3>
             <div class="transfer-card__price">Request Quote <span>dedicated boat · one-way (approx. 40 min)</span></div>
@@ -527,7 +540,7 @@
           </article>
         </div>
 
-        <div class="arrival-steps reveal">
+        <div class="arrival-steps transfer-stage-item" style="--stage-delay: 2.32s;">
           <div class="arrival-step">
             <div class="arrival-step__num">1</div>
             <h4>Share Flight Details</h4>
@@ -550,7 +563,7 @@
           </div>
         </div>
 
-        <div class="etiquette-banner reveal">
+        <div class="etiquette-banner transfer-stage-item" style="--stage-delay: 2.45s;">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
             <circle cx="12" cy="12" r="10"></circle>
             <line x1="12" y1="16" x2="12" y2="12"></line>

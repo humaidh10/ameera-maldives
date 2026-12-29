@@ -2335,6 +2335,60 @@ const SITE_CONFIG = {
     revealEls.forEach((el) => observer.observe(el));
   }
 
+  // Transfers Overhead Drone Boat Arrival Sequence
+  function initTransferDroneSequence() {
+    const transfersSection = document.getElementById('transfers');
+    const replayBoatBtn = document.getElementById('replay-boat-btn');
+    if (!transfersSection) return;
+
+    function triggerTransferArrival() {
+      transfersSection.classList.add('is-arriving');
+    }
+
+    function replayTransferArrival() {
+      if (prefersReducedMotion) {
+        triggerTransferArrival();
+        return;
+      }
+      transfersSection.classList.remove('is-arriving');
+      void transfersSection.offsetWidth;
+      transfersSection.classList.add('is-arriving');
+    }
+
+    if (replayBoatBtn) {
+      replayBoatBtn.addEventListener('click', replayTransferArrival);
+    }
+
+    if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+      triggerTransferArrival();
+      return;
+    }
+
+    if (window.location.hash === '#transfers') {
+      triggerTransferArrival();
+    }
+
+    window.addEventListener('hashchange', () => {
+      if (window.location.hash === '#transfers') {
+        triggerTransferArrival();
+      }
+    });
+
+    const transferObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            triggerTransferArrival();
+            transferObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.14, rootMargin: '0px 0px -40px 0px' }
+    );
+
+    transferObserver.observe(transfersSection);
+  }
+
   // Boot
   initializeDefaults();
   setMealPlan('bb', true);
@@ -2344,4 +2398,5 @@ const SITE_CONFIG = {
   updateStayEstimate();
   bindEvents();
   initScrollReveals();
+  initTransferDroneSequence();
 })();
