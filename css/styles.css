@@ -1483,9 +1483,7 @@ button {
 }
 
 #transfers.is-arriving .transfers-backdrop__boat-track {
-  animation:
-    boatDroneArrival 1.85s cubic-bezier(0.16, 1, 0.3, 1) forwards,
-    boatAmbientDrift 9s ease-in-out 1.85s infinite alternate;
+  animation: boatDroneArrival 1.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
 .transfers-backdrop__scrim {
@@ -1520,27 +1518,16 @@ button {
     opacity: 0;
     transform: translate3d(-50%, 82%, 0) scale(0.92);
   }
-  10% {
+  12% {
     opacity: 1;
   }
-  78% {
+  72% {
     opacity: 1;
     transform: translate3d(-50%, 2%, 0) scale(1);
   }
   100% {
-    opacity: 0.45;
-    transform: translate3d(-50%, 0%, 0) scale(0.99);
-  }
-}
-
-@keyframes boatAmbientDrift {
-  0% {
-    opacity: 0.45;
-    transform: translate3d(-50%, 0%, 0) scale(0.99);
-  }
-  100% {
-    opacity: 0.40;
-    transform: translate3d(-50%, -1.2%, 0) scale(1);
+    opacity: 0;
+    transform: translate3d(-50%, -4%, 0) scale(0.98);
   }
 }
 
@@ -3129,7 +3116,7 @@ button {
   }
 
   .transfers-backdrop__boat-track {
-    opacity: 0.45 !important;
+    opacity: 0 !important;
     transform: translate3d(-50%, 0%, 0) !important;
     animation: none !important;
   }
@@ -3339,6 +3326,11 @@ button {
     transform: translate3d(-50%, 72%, 0) scale(0.94);
   }
 
+  .transfer-card h3 {
+    font-size: clamp(1.32rem, 5.4vw, 1.55rem);
+    text-wrap: balance;
+  }
+
   @keyframes boatDroneArrival {
     0% {
       opacity: 0;
@@ -3347,24 +3339,13 @@ button {
     12% {
       opacity: 1;
     }
-    78% {
+    72% {
       opacity: 1;
       transform: translate3d(-50%, 2%, 0) scale(1);
     }
     100% {
-      opacity: 0.45;
-      transform: translate3d(-50%, 0%, 0) scale(0.99);
-    }
-  }
-
-  @keyframes boatAmbientDrift {
-    0% {
-      opacity: 0.45;
-      transform: translate3d(-50%, 0%, 0) scale(0.99);
-    }
-    100% {
-      opacity: 0.40;
-      transform: translate3d(-50%, -1.2%, 0) scale(1);
+      opacity: 0;
+      transform: translate3d(-50%, -4%, 0) scale(0.98);
     }
   }
 }
