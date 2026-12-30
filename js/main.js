@@ -78,24 +78,50 @@ const SITE_CONFIG = {
   },
 
   excursions: [
-    // Snorkelling & Reef (9)
+    // Snorkel Adventures (8)
     {
       id: 'snorkelling-turtles',
       category: 'snorkelling',
-      categoryLabel: 'Snorkelling & Reef',
-      title: 'Snorkelling with Turtles',
+      categoryLabel: 'Snorkel Adventures',
+      title: 'Turtle Adventure',
       destination: 'Turtle Reef',
       duration: '1–2 hrs',
       transfer: 'By speedboat',
       idealTime: '9:00 AM',
-      description: 'Capture unforgettable moments swimming with turtles while exploring colorful tropical fish and coral reef.',
+      description: 'Capture unforgettable moments swimming with sea turtles while exploring colorful tropical fish and coral reef.',
       image: 'assets/images/excursions/snorkelling-turtles.jpg',
       imageAlt: 'Sea turtle swimming over colorful coral reef fish in clear Maldives waters'
     },
     {
+      id: 'snorkelling-stingrays',
+      category: 'snorkelling',
+      categoryLabel: 'Snorkel Adventures',
+      title: 'Sting Ray Adventure',
+      destination: 'Turtle Reef',
+      duration: '1–2 hrs',
+      transfer: 'By speedboat',
+      idealTime: '9:00 AM',
+      description: 'Snorkel across clear shallow reef waters to encounter graceful stingrays alongside colorful tropical fish.',
+      image: 'assets/images/excursions/snorkelling-stingrays.jpg',
+      imageAlt: 'Two stingrays gliding beneath the clear sunlit surface alongside schooling reef fish'
+    },
+    {
+      id: 'snorkelling-sharks',
+      category: 'snorkelling',
+      categoryLabel: 'Snorkel Adventures',
+      title: 'Shark Adventure',
+      destination: 'Champagiri',
+      duration: '3 hrs',
+      transfer: 'By speedboat',
+      idealTime: '9:00 AM or 2:00 PM',
+      description: 'Create lifelong memories swimming alongside beautiful and gentle nurse sharks in clear atoll water.',
+      image: 'assets/images/excursions/snorkelling-sharks.jpg',
+      imageAlt: 'Swimmer gliding peacefully alongside gentle nurse sharks in turquoise water'
+    },
+    {
       id: 'two-point-snorkelling',
       category: 'snorkelling',
-      categoryLabel: 'Snorkelling & Reef',
+      categoryLabel: 'Snorkel Adventures',
       title: '2 Point Snorkelling',
       destination: 'Turtle Reef & Fish Point',
       duration: '2 hrs',
@@ -108,93 +134,54 @@ const SITE_CONFIG = {
     {
       id: 'snorkelling-manta',
       category: 'snorkelling',
-      categoryLabel: 'Snorkelling & Reef',
-      title: 'Snorkelling with Manta',
-      destination: 'Dhiya Adi / Dhiffushi Lagoon, Fish Point & Maabadhi Neru',
-      duration: '2 hrs 30 min',
+      categoryLabel: 'Snorkel Adventures',
+      title: 'Manta Adventure',
+      destination: 'Dhiya Adi / Dhiffushi Lagoon',
+      duration: '2.5 hrs',
       transfer: 'By speedboat',
       idealTime: '9:00 AM',
-      description: 'Head out across North Malé manta cleaning channels and reef points for an unforgettable drift snorkel.',
+      description: 'Head out across North Malé manta cleaning channels and lagoon reef points for an unforgettable drift snorkel.',
       image: 'assets/images/excursions/snorkelling-manta.jpg',
-      imageAlt: 'Manta ray gliding effortlessly through deep blue ocean waters'
-    },
-    {
-      id: 'live-coral-garden',
-      category: 'snorkelling',
-      categoryLabel: 'Snorkelling & Reef',
-      title: 'Snorkelling in Live Coral Garden',
-      destination: 'Coral Garden',
-      duration: '2 hrs',
-      transfer: 'By speedboat',
-      idealTime: '9:00 AM',
-      description: 'Glide over thriving hard and soft coral formations teeming with reef life in clear turquoise water.',
-      image: 'assets/images/excursions/live-coral-garden.jpg',
-      imageAlt: 'Thriving plate and staghorn coral colonies in crystal-clear Maldives reef'
+      imageAlt: 'Manta ray gliding effortlessly through turquoise Maldives reef waters'
     },
     {
       id: 'swimming-dolphin',
       category: 'snorkelling',
-      categoryLabel: 'Snorkelling & Reef',
+      categoryLabel: 'Snorkel Adventures',
       title: 'Swimming with Dolphins',
-      destination: 'Dhiffushi Outer Reef / Lagoon',
+      destination: 'Dhiffushi Lagoon',
       duration: '1–2 hrs',
       transfer: 'By speedboat',
-      idealTime: 'During the day',
-      description: 'Venture into the outer reef channel by speedboat for a chance to swim near wild pods of dolphins.',
+      idealTime: 'Daytime',
+      description: 'Venture into the outer lagoon channel by speedboat for a chance to swim near wild pods of dolphins.',
       image: 'assets/images/excursions/swimming-dolphin.jpg',
       imageAlt: 'Snorkeler swimming alongside wild spinner dolphins in deep blue water'
     },
     {
-      id: 'snorkelling-sharks',
+      id: 'live-coral-garden',
       category: 'snorkelling',
-      categoryLabel: 'Snorkelling & Reef',
-      title: 'Snorkelling with Sharks',
-      destination: 'Champagiri',
-      duration: '3 hrs',
-      transfer: 'By speedboat',
-      idealTime: '9:00 AM or 2:00 PM',
-      description: 'Create lifelong memories swimming alongside beautiful and gentle nurse sharks in clear atoll water.',
-      image: 'assets/images/excursions/snorkelling-sharks.jpg',
-      imageAlt: 'Swimmer gliding peacefully alongside gentle nurse sharks in turquoise water'
-    },
-    {
-      id: 'snorkelling-stingrays',
-      category: 'snorkelling',
-      categoryLabel: 'Snorkelling & Reef',
-      title: 'Snorkelling with Stingrays',
-      destination: 'Fish Tank',
-      duration: '3 hrs',
-      transfer: 'By speedboat',
-      idealTime: '9:00 AM',
-      description: 'Jump into the water at Fish Tank to encounter magnificent stingrays surrounded by colorful tropical fish.',
-      image: 'assets/images/excursions/snorkelling-stingrays.jpg',
-      imageAlt: 'Snorkelers floating above stingrays and schooling bannerfish'
-    },
-    {
-      id: 'scuba-diving',
-      category: 'snorkelling',
-      categoryLabel: 'Snorkelling & Reef',
-      title: 'Scuba Diving',
-      destination: 'Dive sites nearby Dhiffushi',
+      categoryLabel: 'Snorkel Adventures',
+      title: 'Coral Adventure',
+      destination: 'Coral Garden',
       duration: '2 hrs',
-      transfer: 'By speedboat / dhoni',
+      transfer: 'By speedboat',
       idealTime: '9:00 AM',
-      description: 'Discover rich North Malé reef walls and channels at nearby dive sites around Dhiffushi.',
-      image: 'assets/images/excursions/scuba-diving.jpg',
-      imageAlt: 'Scuba divers descending beneath sunlit Maldives reef waters'
+      description: 'Enjoy the vibrant colors of one of the finest coral gardens and reef snorkel spots in the Maldives.',
+      image: 'assets/images/excursions/live-coral-garden.jpg',
+      imageAlt: 'Freediver gliding down a sunlit coral reef wall surrounded by orange reef fish'
     },
     {
       id: 'whale-shark',
       category: 'snorkelling',
-      categoryLabel: 'Snorkelling & Reef',
-      title: 'Whale Shark Full-Day Trip',
+      categoryLabel: 'Snorkel Adventures',
+      title: 'Whale Shark Adventure',
       destination: 'South Ari Atoll',
-      duration: 'Full day',
+      duration: 'Full day until 5:00 PM',
       transfer: 'By speedboat',
-      idealTime: '6:30 AM – 5:00 PM',
-      description: 'Full-day whale shark expedition to South Ari Atoll with lunch at Dhigurah and snacks included.',
+      idealTime: '6:30 AM',
+      description: 'A dream full-day expedition to South Ari Atoll for the chance to swim alongside majestic whale sharks.',
       image: 'assets/images/excursions/whale-shark.jpg',
-      imageAlt: 'Snorkeler swimming beside a spotted whale shark in South Ari Atoll'
+      imageAlt: 'Whale shark gliding through clear blue Maldives waters with sun rays'
     },
 
     // Sandbank & Dining (14)
@@ -209,7 +196,7 @@ const SITE_CONFIG = {
       idealTime: '9:00 AM',
       description: 'Unwind on a powder-white sandbank surrounded by crystal-clear shallow turquoise lagoon water.',
       image: 'assets/images/excursions/relaxing-sandbank.jpg',
-      imageAlt: 'Single beach umbrella standing on a secluded white-sand Maldives sandbank'
+      imageAlt: 'Secluded white-sand Maldives sandbank surrounded by calm turquoise water'
     },
     {
       id: 'sandbank-breakfast',
@@ -222,7 +209,7 @@ const SITE_CONFIG = {
       idealTime: '9:00 AM',
       description: 'Start the morning with a shaded table setup and breakfast served right on Dhiffushi Sandbank.',
       image: 'assets/images/excursions/sandbank-breakfast.jpg',
-      imageAlt: 'Shaded breakfast table set beneath an umbrella on Dhiffushi Sandbank'
+      imageAlt: 'Shaded dining table and umbrella set on a tranquil white-sand Maldives sandbank'
     },
     {
       id: 'sandbank-lunch',
@@ -235,7 +222,7 @@ const SITE_CONFIG = {
       idealTime: '12:00 PM',
       description: 'Enjoy a midday island lunch beneath a beach umbrella on our white-sand sandbank.',
       image: 'assets/images/excursions/sandbank-lunch.jpg',
-      imageAlt: 'Shaded lunch setup on a white sandbank surrounded by calm turquoise water'
+      imageAlt: 'Guest enjoying a shaded lunch table under a beige umbrella along the turquoise sandbank shore'
     },
     {
       id: 'sandbank-lunch-bbq',
@@ -251,17 +238,16 @@ const SITE_CONFIG = {
       imageAlt: 'Guests relaxing on white sandbank cushions under an umbrella with waiter service'
     },
     {
-      id: 'sandbank-dinner',
+      id: 'jetski-sandbank',
       category: 'sandbank-dining',
       categoryLabel: 'Sandbank & Dining',
-      title: 'Sandbank Dinner',
+      title: 'Jetski Sandbank',
       destination: 'Dhiffushi Sandbank',
-      duration: '2 hrs',
-      transfer: 'By speedboat',
-      idealTime: '5:30 PM',
-      description: 'Romantic lantern-lit dinner set on Dhiffushi Sandbank as the sky turns amber and rose.',
-      image: 'assets/images/excursions/sandbank-dinner.jpg',
-      imageAlt: 'Lantern-lit twilight dinner setup on a quiet sandbank surrounded by ocean'
+      duration: '30 min',
+      idealTime: 'Daytime',
+      description: 'Zip across the turquoise water by jetski straight to Dhiffushi’s white-sand sandbank.',
+      image: 'assets/images/excursions/jetski-sandbank.jpg',
+      imageAlt: 'Jetskis anchored along a pristine white-sand Maldives sandbank'
     },
     {
       id: 'sandbank-dinner-bbq',
@@ -275,42 +261,6 @@ const SITE_CONFIG = {
       description: 'Candlelit sunset BBQ feast prepared for an unforgettable evening on the sandbank.',
       image: 'assets/images/excursions/sandbank-dinner-bbq.jpg',
       imageAlt: 'Romantic candlelit BBQ dinner for two on a Maldives sandbank at sunset'
-    },
-    {
-      id: 'floating-breakfast-continental',
-      category: 'sandbank-dining',
-      categoryLabel: 'Sandbank & Dining',
-      title: 'Floating Breakfast (Continental)',
-      destination: 'Dhiffushi Beach',
-      duration: '1–2 hrs',
-      idealTime: '8:00 AM',
-      description: 'Continental morning spread served in a woven floating tray right in Dhiffushi’s calm shallows.',
-      image: 'assets/images/excursions/floating-breakfast-continental.jpg',
-      imageAlt: 'Woven floating tray with continental breakfast in clear lagoon water'
-    },
-    {
-      id: 'floating-breakfast-tropical',
-      category: 'sandbank-dining',
-      categoryLabel: 'Sandbank & Dining',
-      title: 'Floating Breakfast (Tropical)',
-      destination: 'Dhiffushi',
-      duration: '1–2 hrs',
-      idealTime: '8:00 AM',
-      description: 'Fresh tropical fruits, island bites, and morning refreshments served on a floating breakfast tray.',
-      image: 'assets/images/excursions/floating-breakfast-tropical.jpg',
-      imageAlt: 'Tropical fruits and island morning spread served over shallow beach water'
-    },
-    {
-      id: 'floating-lunch',
-      category: 'sandbank-dining',
-      categoryLabel: 'Sandbank & Dining',
-      title: 'Floating Lunch',
-      destination: 'Dhiffushi Lagoon',
-      duration: '1–2 hrs',
-      idealTime: '12:00 PM',
-      description: 'A shaded shallow-water lunch setup right inside the turquoise Dhiffushi lagoon.',
-      image: 'assets/images/excursions/floating-lunch.jpg',
-      imageAlt: 'Shallow lagoon lunch table with blue umbrella in clear Dhiffushi waters'
     },
     {
       id: 'beach-lunch',
@@ -370,66 +320,89 @@ const SITE_CONFIG = {
       idealTime: '8:00 PM',
       description: 'Cozy evening beach bonfire under the Maldivian stars to unwind with friends and family.',
       image: 'assets/images/excursions/bonfire-beach.jpg',
-      imageAlt: 'Warm evening beach bonfire glowing by the water under night skies'
+      imageAlt: 'Crackling evening beach bonfire sending glowing sparks into the dusk sky'
+    },
+    {
+      id: 'floating-breakfast-continental',
+      category: 'sandbank-dining',
+      categoryLabel: 'Sandbank & Dining',
+      title: 'Floating Breakfast Continental',
+      destination: 'Dhiffushi',
+      duration: '1–2 hrs',
+      idealTime: '8:00 AM',
+      description: 'Continental morning spread served in a woven floating tray right in Dhiffushi’s calm shallows.',
+      image: 'assets/images/excursions/floating-breakfast-continental.jpg',
+      imageAlt: 'Fresh pineapple, papaya, coconut, and berries arranged on a wooden board beside turquoise pool water'
+    },
+    {
+      id: 'floating-breakfast-tropical',
+      category: 'sandbank-dining',
+      categoryLabel: 'Sandbank & Dining',
+      title: 'Floating Breakfast Tropical',
+      destination: 'Dhiffushi',
+      duration: '1–2 hrs',
+      idealTime: '8:00 AM',
+      description: 'Fresh tropical fruits, island bites, and morning refreshments served on a floating breakfast tray.',
+      image: 'assets/images/excursions/floating-breakfast-tropical.jpg',
+      imageAlt: 'Sunlit spread of ripe papaya, fresh citrus, pears, and strawberries on striped linen'
+    },
+    {
+      id: 'floating-lunch',
+      category: 'sandbank-dining',
+      categoryLabel: 'Sandbank & Dining',
+      title: 'Floating Lunch',
+      destination: 'Dhiffushi',
+      duration: '1–2 hrs',
+      idealTime: '12:00 PM',
+      description: 'A shaded shallow-water lunch setup right inside the turquoise Dhiffushi lagoon.',
+      image: 'assets/images/excursions/floating-lunch.jpg',
+      imageAlt: 'Shallow lagoon lunch table with blue umbrella in clear Dhiffushi waters'
     },
 
-    // Fishing & Islands (10)
+    // Island Life & Cruises (10)
     {
-      id: 'dolphin-cruising',
+      id: 'island-hopping-2',
       category: 'cruising-islands',
-      categoryLabel: 'Fishing & Islands',
-      title: 'Dolphin Cruising',
-      destination: 'Dhiffushi Outer Reef / Lagoon',
-      duration: '1–2 hrs',
+      categoryLabel: 'Island Life & Cruises',
+      title: 'Island Hopping (2 Islands)',
+      destination: 'Thulusdhoo & Asdhoo',
+      duration: 'Full day until 5:00 PM',
       transfer: 'By speedboat',
-      idealTime: '5:00 PM',
-      description: 'Late-afternoon boat cruise across the outer reef channel to watch wild dolphins glide beside the bow.',
-      image: 'assets/images/excursions/dolphin-cruising.jpg',
-      imageAlt: 'Wild dolphins swimming beside the bow of a speedboat at golden hour'
-    },
-    {
-      id: 'day-fishing',
-      category: 'cruising-islands',
-      categoryLabel: 'Fishing & Islands',
-      title: 'Day Fishing',
-      destination: 'Dhiffushi Reef',
-      duration: '2 hrs',
-      transfer: 'By speedboat / dhoni',
       idealTime: '9:00 AM',
-      description: 'Morning reef fishing excursion along Dhiffushi’s productive coral ledges.',
-      image: 'assets/images/excursions/day-fishing.jpg',
-      imageAlt: 'Smiling fisherman holding a fresh reef catch aboard the boat'
+      description: 'Discover two contrasting Kaafu Atoll islands—Thulusdhoo and Asdhoo—in one full-day tour.',
+      image: 'assets/images/excursions/island-hopping-2.jpg',
+      imageAlt: 'Aerial view of Maldives islands ringed by glowing turquoise coral reefs in deep blue ocean'
     },
     {
-      id: 'night-fishing',
+      id: 'island-hopping-3',
       category: 'cruising-islands',
-      categoryLabel: 'Fishing & Islands',
-      title: 'Night Fishing (Sunset)',
-      destination: 'Dhiffushi Outer Reef',
-      duration: '2 hrs',
+      categoryLabel: 'Island Life & Cruises',
+      title: 'Island Hopping (3 Islands)',
+      destination: 'Thulusdhoo, Huraa & Asdhoo',
+      duration: 'Full day until 5:00 PM',
       transfer: 'By speedboat',
-      idealTime: '5:00 PM',
-      description: 'Traditional sunset-to-dusk hand-line fishing trip along Dhiffushi’s outer reef.',
-      image: 'assets/images/excursions/night-fishing.jpg',
-      imageAlt: 'Hand-line fishing catch silhouetted against a golden ocean sunset'
+      idealTime: '9:00 AM',
+      description: 'Full-day North Malé island hopping itinerary visiting Thulusdhoo, Huraa, and Asdhoo.',
+      image: 'assets/images/excursions/island-hopping-3.jpg',
+      imageAlt: 'Speedboat cruising past tropical Maldives islands and turquoise lagoon water villas'
     },
     {
-      id: 'morning-trolling',
+      id: 'picnic-island-full',
       category: 'cruising-islands',
-      categoryLabel: 'Fishing & Islands',
-      title: 'Morning Trolling',
-      destination: 'Dhiffushi Outer Reef',
-      duration: '2–3 hrs',
-      transfer: 'By speedboat / dhoni',
-      idealTime: '5:30 AM',
-      description: 'Early-sunrise big-game trolling across the outer atoll channel for pelagic sport fish.',
-      image: 'assets/images/excursions/morning-trolling.jpg',
-      imageAlt: 'Trolling rods rigged off the stern into a glowing sunrise wake'
+      categoryLabel: 'Island Life & Cruises',
+      title: 'Picnic Island (Full Day)',
+      destination: 'Asdhoo Sun Island',
+      duration: 'Full day until 5:00 PM',
+      transfer: 'By speedboat',
+      idealTime: '9:00 AM',
+      description: 'Spend a full sunlit day soaking up island life on Asdhoo Sun Island.',
+      image: 'assets/images/excursions/picnic-island-full.jpg',
+      imageAlt: 'Aerial view of a wide white-sand beach tip and lush tropical picnic island surrounded by reefs'
     },
     {
       id: 'picnic-island-half',
       category: 'cruising-islands',
-      categoryLabel: 'Fishing & Islands',
+      categoryLabel: 'Island Life & Cruises',
       title: 'Picnic Island (Half Day)',
       destination: 'Asdhoo Sun Island',
       duration: '4 hrs',
@@ -437,64 +410,51 @@ const SITE_CONFIG = {
       idealTime: '8:00 AM – 12:00 PM',
       description: 'Morning getaway to Asdhoo Sun Island for tranquil beaches, swimming, and island exploration.',
       image: 'assets/images/excursions/picnic-island-half.jpg',
-      imageAlt: 'Aerial view of green picnic island surrounded by white sand and reef lagoon'
-    },
-    {
-      id: 'picnic-island-full',
-      category: 'cruising-islands',
-      categoryLabel: 'Fishing & Islands',
-      title: 'Picnic Island (Full Day)',
-      destination: 'Asdhoo Sun Island',
-      duration: 'Full day',
-      transfer: 'By speedboat',
-      idealTime: '9:00 AM – 5:00 PM',
-      description: 'Spend a full sunlit day soaking up island life on Asdhoo Sun Island.',
-      image: 'assets/images/excursions/picnic-island-full.jpg',
-      imageAlt: 'Top-down aerial shot of tropical picnic island ringed by turquoise shallows'
-    },
-    {
-      id: 'island-hopping-2',
-      category: 'cruising-islands',
-      categoryLabel: 'Fishing & Islands',
-      title: 'Island Hopping (2 Islands)',
-      destination: 'Thulusdhoo & Asdhoo',
-      duration: 'Full day',
-      transfer: 'By speedboat',
-      idealTime: '9:00 AM – 5:00 PM',
-      description: 'Discover two contrasting Kaafu Atoll islands—Thulusdhoo and Asdhoo—in one full-day tour.',
-      image: 'assets/images/excursions/island-hopping-2.jpg',
-      imageAlt: 'Palm-lined beach and wooden island jetty connecting neighboring Maldives islands'
-    },
-    {
-      id: 'island-hopping-3',
-      category: 'cruising-islands',
-      categoryLabel: 'Fishing & Islands',
-      title: 'Island Hopping (3 Islands)',
-      destination: 'Thulusdhoo, Huraa & Asdhoo',
-      duration: 'Full day',
-      transfer: 'By speedboat',
-      idealTime: '9:00 AM – 5:00 PM',
-      description: 'Full-day North Malé island hopping itinerary visiting Thulusdhoo, Huraa, and Asdhoo.',
-      image: 'assets/images/excursions/island-hopping-3.jpg',
-      imageAlt: 'Aerial view of a Maldives island harbor jetty and emerald lagoon cove'
+      imageAlt: 'Top-down aerial view of an emerald green picnic island ringed by turquoise shallows'
     },
     {
       id: 'overnight-picnic-island',
       category: 'cruising-islands',
-      categoryLabel: 'Fishing & Islands',
+      categoryLabel: 'Island Life & Cruises',
       title: 'Overnight Picnic Island',
-      destination: 'Asdu Sun Island',
+      destination: 'Asdhoo Sun Island',
       duration: 'Overnight',
       transfer: 'By speedboat',
       idealTime: '5:00 PM – 7:00 AM',
-      description: 'Sleep beneath the stars on an overnight beachfront camping escape at Asdu Sun Island.',
+      description: 'Sleep beneath the stars on an overnight beachfront camping escape at Asdhoo Sun Island.',
       image: 'assets/images/excursions/overnight-picnic-island.jpg',
       imageAlt: 'Beachfront overnight island tents lined along golden sunset sands'
     },
     {
+      id: 'day-fishing',
+      category: 'cruising-islands',
+      categoryLabel: 'Island Life & Cruises',
+      title: 'Day Fishing',
+      destination: 'Dhiffushi Reef',
+      duration: '2 hrs',
+      transfer: 'By speedboat / dhoni',
+      idealTime: '9:00 AM',
+      description: 'Morning reef fishing excursion along Dhiffushi’s productive coral ledges.',
+      image: 'assets/images/excursions/day-fishing.jpg',
+      imageAlt: 'Angler reeling in a fishing rod over sparkling open daytime ocean water'
+    },
+    {
+      id: 'night-fishing',
+      category: 'cruising-islands',
+      categoryLabel: 'Island Life & Cruises',
+      title: 'Night Fishing (Sunset)',
+      destination: 'Dhiffushi Outer Reef',
+      duration: '2 hrs',
+      transfer: 'By speedboat',
+      idealTime: '5:00 PM',
+      description: 'Traditional sunset-to-dusk hand-line fishing trip along Dhiffushi’s outer reef.',
+      image: 'assets/images/excursions/night-fishing.jpg',
+      imageAlt: 'Silhouette of a fisherman casting a line from a boat against a golden sunset ocean'
+    },
+    {
       id: 'glamping-shell-island',
       category: 'cruising-islands',
-      categoryLabel: 'Fishing & Islands',
+      categoryLabel: 'Island Life & Cruises',
       title: 'Glamping on Shell Island',
       destination: 'Shell Island',
       duration: 'Overnight',
@@ -504,76 +464,90 @@ const SITE_CONFIG = {
       image: 'assets/images/excursions/glamping-shell-island.jpg',
       imageAlt: 'Canopy bed glamping setup with glowing evening lights on Shell Island sandbank'
     },
+    {
+      id: 'dolphin-cruising',
+      category: 'cruising-islands',
+      categoryLabel: 'Island Life & Cruises',
+      title: 'Dolphin Cruising',
+      destination: 'Dhiffushi Lagoon',
+      duration: '1–2 hrs',
+      transfer: 'By speedboat',
+      idealTime: '5:00 PM',
+      description: 'Late-afternoon boat cruise across the lagoon to watch wild dolphins glide beside the bow.',
+      image: 'assets/images/excursions/dolphin-cruising.jpg',
+      imageAlt: 'Pod of wild spinner dolphins gliding through sunlit turquoise ocean water'
+    },
+    {
+      id: 'morning-trolling',
+      category: 'cruising-islands',
+      categoryLabel: 'Island Life & Cruises',
+      title: 'Morning Trolling',
+      destination: 'Dhiffushi Outer Reef',
+      duration: '2–3 hrs',
+      transfer: 'By speedboat / dhoni',
+      idealTime: '5:30 AM',
+      description: 'Early-sunrise big-game trolling across the outer atoll channel for pelagic sport fish.',
+      image: 'assets/images/excursions/morning-trolling.jpg',
+      imageAlt: 'Trolling rods rigged off the stern into a glowing sunrise wake'
+    },
 
-    // Watersports (8)
+    // Water Activities (8)
     {
       id: 'jetski-fun-ride',
       category: 'watersports',
-      categoryLabel: 'Watersports',
+      categoryLabel: 'Water Activities',
       title: 'Jetski Fun Ride',
       destination: 'Dhiffushi Lagoon',
       duration: '30 min',
-      idealTime: 'During the day',
+      idealTime: 'Daytime',
       description: 'High-energy 30-minute jetski ride across the wide, open turquoise Dhiffushi lagoon.',
       image: 'assets/images/excursions/jetski-fun-ride.jpg',
-      imageAlt: 'Two riders cheering while speeding across the turquoise lagoon on a jetski'
+      imageAlt: 'Rider cruising on a white jetski along shallow crystal water beside a palm-lined Maldives beach'
     },
     {
       id: 'jetski-dolphin',
       category: 'watersports',
-      categoryLabel: 'Watersports',
+      categoryLabel: 'Water Activities',
       title: 'Jetski Dolphin',
       destination: 'Dhiffushi Lagoon',
       duration: '30 min',
-      idealTime: 'During the day',
+      idealTime: 'Daytime',
       description: 'Guided 30-minute jetski excursion cruising out to spot dolphins in the lagoon.',
       image: 'assets/images/excursions/jetski-dolphin.jpg',
       imageAlt: 'Pods of dolphins leaping beside a jetski in clear blue Maldives waters'
     },
     {
-      id: 'jetski-sandbank',
-      category: 'watersports',
-      categoryLabel: 'Watersports',
-      title: 'Jetski Sandbank',
-      destination: 'Dhiffushi Sandbank',
-      duration: '30 min',
-      idealTime: 'During the day',
-      description: 'Zip across the turquoise water by jetski straight to Dhiffushi’s white-sand sandbank.',
-      image: 'assets/images/excursions/jetski-sandbank.jpg',
-      imageAlt: 'Jetskis anchored along a pristine white-sand Maldives sandbank'
-    },
-    {
       id: 'jetski-tour',
       category: 'watersports',
-      categoryLabel: 'Watersports',
+      categoryLabel: 'Water Activities',
       title: 'Jetski Tour',
-      destination: 'Dhiffushi Lagoon, Sandbank, Outer Reef & Dolphins',
+      destination: 'Dhiffushi Lagoon, Sandbank, Outer Reef & Dolphin',
       duration: '1 hr',
-      idealTime: 'During the day',
+      idealTime: 'Daytime',
       description: 'Complete 1-hour guided jetski adventure covering lagoon, sandbank, outer reef, and dolphin waters.',
       image: 'assets/images/excursions/jetski-tour.jpg',
-      imageAlt: 'Group guided jetski tour riding across bright turquoise waters'
+      imageAlt: 'Rider carving across vivid turquoise lagoon water on a yellow and white jetski'
     },
     {
       id: 'banana-rides',
       category: 'watersports',
-      categoryLabel: 'Watersports',
+      categoryLabel: 'Water Activities',
       title: 'Banana Rides',
       destination: 'Dhiffushi Lagoon',
       duration: '20 min',
-      idealTime: 'During the day',
+      idealTime: 'Daytime',
       description: 'Fun group towable banana boat ride across the calm Dhiffushi lagoon.',
       image: 'assets/images/excursions/banana-rides.jpg',
-      imageAlt: 'Yellow towable banana boat gliding over emerald water off a palm beach'
+      imageAlt: 'Group riding a yellow towable banana boat across sparkling turquoise waves off a palm beach'
     },
     {
       id: 'funtube',
       category: 'watersports',
-      categoryLabel: 'Watersports',
+      categoryLabel: 'Water Activities',
       title: 'Funtube',
       destination: 'Dhiffushi Lagoon',
       duration: '20 min',
-      idealTime: 'During the day',
+      idealTime: 'Daytime',
       description: 'Exciting 20-minute inflatable funtube ride skimming across turquoise lagoon water.',
       image: 'assets/images/excursions/funtube.jpg',
       imageAlt: 'Laughing guests holding on during an inflatable funtube ride over sea spray'
@@ -581,26 +555,40 @@ const SITE_CONFIG = {
     {
       id: 'kayaking',
       category: 'watersports',
-      categoryLabel: 'Watersports',
+      categoryLabel: 'Water Activities',
       title: 'Kayaking',
       destination: 'Dhiffushi Lagoon',
       duration: '1 hr',
-      idealTime: 'During the day',
+      idealTime: 'Daytime',
       description: 'Paddle at your own pace across crystal-clear shallow water along Dhiffushi’s shore.',
       image: 'assets/images/excursions/kayaking.jpg',
-      imageAlt: 'Guest paddling a kayak over shallow translucent lagoon water by island greenery'
+      imageAlt: 'Couple paddling a bright green kayak across glowing shallow turquoise lagoon water'
     },
     {
       id: 'paddle-boarding',
       category: 'watersports',
-      categoryLabel: 'Watersports',
+      categoryLabel: 'Water Activities',
       title: 'Paddle Boarding',
       destination: 'Dhiffushi Lagoon',
       duration: '1 hr',
-      idealTime: 'During the day',
+      idealTime: 'Daytime',
       description: 'Stand-up paddleboarding session over calm emerald shallows under tropical skies.',
       image: 'assets/images/excursions/paddle-boarding.jpg',
-      imageAlt: 'Stand-up paddleboarder gliding across glassy calm ocean shallows'
+      imageAlt: 'Split-level view of a stand-up paddleboarder gliding above clear blue ocean water'
+    },
+    {
+      id: 'scuba-diving',
+      category: 'watersports',
+      categoryLabel: 'Water Activities',
+      operator: 'Operated by a 3rd party',
+      title: 'Scuba Diving',
+      destination: 'Dive sites nearby Dhiffushi',
+      duration: '2 hrs',
+      transfer: 'By speedboat / dhoni',
+      idealTime: '9:00 AM',
+      description: 'Discover rich North Malé reef walls and channels at nearby dive sites around Dhiffushi.',
+      image: 'assets/images/excursions/scuba-diving.jpg',
+      imageAlt: 'Scuba diver swimming above a coral reef under dramatic sunlit rays and rising bubbles'
     },
 
     // Island Weddings (4)
@@ -614,46 +602,46 @@ const SITE_CONFIG = {
       idealTime: '4:00 PM',
       description: 'Intimate tropical floral arch ceremony set directly on Dhiffushi Beach at golden hour.',
       image: 'assets/images/excursions/wedding-beach.jpg',
-      imageAlt: 'Bride and groom standing beneath a driftwood beach wedding arch by the ocean'
+      imageAlt: 'Bamboo seating with peach sashes facing a draped white floral wedding arch on a sunlit beach'
     },
     {
       id: 'wedding-sandbank',
       category: 'weddings',
       categoryLabel: 'Island Weddings',
       title: 'Wedding on the Sandbank',
-      destination: 'Sandbank',
+      destination: 'Dhiffushi Sandbank',
       duration: '3 hrs',
       transfer: 'By speedboat',
       idealTime: '3:00 PM',
       description: 'Private vow renewal or symbolic ceremony framed by ocean horizon on a secluded sandbank.',
       image: 'assets/images/excursions/wedding-sandbank.jpg',
-      imageAlt: 'Romantic floral arch and lantern aisle setup for a sandbank wedding ceremony'
+      imageAlt: 'White aisle lined with pink floral arrangements leading to a beachfront wedding arch beside turquoise water'
     },
     {
       id: 'wedding-picnic-island',
       category: 'weddings',
       categoryLabel: 'Island Weddings',
-      title: 'Wedding on the Picnic Island',
+      title: 'Wedding Picnic Island',
       destination: 'Asdu Sun Island',
       duration: '3 hrs',
       transfer: 'By speedboat',
       idealTime: '4:00 PM',
       description: 'Traditional Maldivian Bodu Beru celebration and beach wedding setup on Asdu Sun Island.',
       image: 'assets/images/excursions/wedding-picnic-island.jpg',
-      imageAlt: 'Traditional Maldivian Bodu Beru drummers celebrating under a white beach canopy'
+      imageAlt: 'Bride walking barefoot in gentle ocean waves in an embroidered white beach wedding gown'
     },
     {
       id: 'wedding-all-inclusive',
       category: 'weddings',
       categoryLabel: 'Island Weddings',
-      title: 'Wedding All-Inclusive',
+      title: 'Wedding All Inclusive',
       destination: 'Asdu Sun Island',
       duration: '4 hrs',
       transfer: 'By speedboat',
       idealTime: '4:00 PM – 8:00 PM',
       description: 'Includes full wedding ceremony on Asdu Sun Island, photo shoot with drone, and romantic candlelight beach dinner.',
       image: 'assets/images/excursions/wedding-all-inclusive.jpg',
-      imageAlt: 'Newlywed couple toasting beneath a palm leaf archway on the beach at sunset'
+      imageAlt: 'Beachfront wedding arch draped in blue and white fabric over a pink rose petal aisle by sparkling ocean water'
     }
   ],
 
@@ -1357,6 +1345,9 @@ const SITE_CONFIG = {
             </div>
           `
           : '';
+        const operatorBadge = item.operator
+          ? `<p class="excursion-card__partner">${item.operator}</p>`
+          : '';
         const transferRow = item.transfer
           ? `<li><strong>Transfer:</strong> ${item.transfer}</li>`
           : '';
@@ -1372,6 +1363,7 @@ const SITE_CONFIG = {
                 <span class="excursion-card__duration">${item.duration}</span>
               </div>
               <h3 class="excursion-card__title">${item.title}</h3>
+              ${operatorBadge}
               <p class="excursion-card__desc">${item.description}</p>
               <ul class="excursion-meta">
                 <li><strong>Destination:</strong> ${item.destination}</li>
